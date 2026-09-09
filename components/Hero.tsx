@@ -55,21 +55,21 @@ export function Hero() {
 
             <ScrollAnimator animation="fadeInUp" delay={420}>
               <div className="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-4">
+                <Link
+                  href="/portafolio"
+                  className="group flex items-center justify-center gap-2 rounded-full bg-cb-yellow px-7 py-3.5 text-base font-semibold text-cb-dark shadow-[0_10px_30px_rgba(255,222,0,0.28)] transition-all duration-300 hover:bg-cb-white md:py-4 md:text-lg"
+                >
+                  Ver portafolio
+                  <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                </Link>
                 <a
                   href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-center justify-center gap-2 rounded-full bg-cb-yellow px-7 py-3.5 text-base font-semibold text-cb-dark shadow-[0_10px_30px_rgba(255,222,0,0.28)] transition-all duration-300 hover:bg-cb-white md:py-4 md:text-lg"
-                >
-                  Hablemos de tu idea
-                  <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                </a>
-                <Link
-                  href="/portafolio"
                   className="flex items-center justify-center rounded-full border border-cb-white/25 bg-cb-purple/35 px-7 py-3.5 text-base font-medium text-cb-white backdrop-blur-md transition-all duration-300 hover:bg-cb-purple/55 md:py-4 md:text-lg"
                 >
-                  Explorar proyectos
-                </Link>
+                  Hablemos de tu idea
+                </a>
               </div>
             </ScrollAnimator>
           </div>
