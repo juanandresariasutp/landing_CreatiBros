@@ -48,46 +48,46 @@ export default function NosotrosPage() {
       </section>
 
       {/* Propósito */}
-      <section className="bg-cb-navy text-cb-white dark:bg-[#0c1220] py-20 lg:py-24 px-4 sm:px-6 lg:px-8 shadow-2xl">
+      <section className="bg-gradient-to-br from-cb-cream via-cb-white to-cb-yellow/15 dark:from-cb-dark dark:via-[#21102f] dark:to-cb-navy/60 text-cb-dark dark:text-cb-white py-20 lg:py-24 px-4 sm:px-6 lg:px-8 border-y border-cb-purple/15 dark:border-cb-yellow/10 transition-colors duration-300">
         <div className="max-w-7xl mx-auto">
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <ScrollAnimator animation="fadeInLeft">
             <div>
-              <h2 className="font-arsenica text-4xl lg:text-5xl font-bold mb-6 text-white drop-shadow-md">
-                Nuestro <span className="text-cb-purple italic">Propósito</span>
+              <h2 className="font-arsenica text-4xl lg:text-5xl font-bold mb-6 text-cb-dark dark:text-cb-white">
+                Nuestro <span className="text-cb-purple dark:text-cb-yellow italic">Propósito</span>
               </h2>
-              <p className="text-lg text-cb-lavender-light mb-6 leading-relaxed">
+              <p className="text-lg text-cb-dark/75 dark:text-cb-white/80 mb-6 leading-relaxed">
                 Nos enfocamos no solo en documentar de forma espectacular tus eventos más preciados, 
                 sino en ser aliados estratégicos para las marcas del <strong>Eje Cafetero</strong>.
               </p>
-              <p className="text-lg text-cb-lavender-light mb-8 leading-relaxed">
+              <p className="text-lg text-cb-dark/75 dark:text-cb-white/80 mb-8 leading-relaxed">
                 A través del uso creativo del marketing digital, la fotografía de alto nivel y la producción de video, ayudamos a los emprendedores y empresas a destacar, conectar con su audiencia y crecer en un mercado cada vez más competitivo.
               </p>
               
               <div className="grid grid-cols-2 gap-6 mt-10">
                 <div className="flex items-start gap-4">
-                  <div className="p-3 bg-cb-purple/20 rounded-xl text-cb-purple">
+                  <div className="p-3 bg-cb-purple/10 dark:bg-cb-yellow/15 rounded-xl text-cb-purple dark:text-cb-yellow border border-cb-purple/10 dark:border-cb-yellow/20">
                     <Camera className="w-6 h-6" />
                   </div>
                   <div>
-                    <h4 className="font-bold text-white">Eventos</h4>
-                    <p className="text-sm text-cb-lavender-light mt-1">Memorias imborrables</p>
+                    <h4 className="font-bold text-cb-dark dark:text-cb-white">Eventos</h4>
+                    <p className="text-sm text-cb-dark/60 dark:text-cb-white/65 mt-1">Memorias imborrables</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
-                  <div className="p-3 bg-cb-purple/20 rounded-xl text-cb-purple">
+                  <div className="p-3 bg-cb-purple/10 dark:bg-cb-yellow/15 rounded-xl text-cb-purple dark:text-cb-yellow border border-cb-purple/10 dark:border-cb-yellow/20">
                     <Mountain className="w-6 h-6" />
                   </div>
                   <div>
-                    <h4 className="font-bold text-white">Eje Cafetero</h4>
-                    <p className="text-sm text-cb-lavender-light mt-1">Impulso local</p>
+                    <h4 className="font-bold text-cb-dark dark:text-cb-white">Eje Cafetero</h4>
+                    <p className="text-sm text-cb-dark/60 dark:text-cb-white/65 mt-1">Impulso local</p>
                   </div>
                 </div>
               </div>
             </div>
             </ScrollAnimator>
             
-            <ScrollAnimator animation="fadeInRight" delay={120} className="relative aspect-square md:aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl group">
+            <ScrollAnimator animation="fadeInRight" delay={120} className="relative aspect-square md:aspect-[4/3] rounded-3xl overflow-hidden shadow-[0_22px_60px_rgba(90,31,140,0.18)] dark:shadow-[0_24px_70px_rgba(0,0,0,0.4)] border border-cb-purple/15 dark:border-cb-yellow/15 group">
                {/* Imagen representativa del eje cafetero o trabajando. Reemplazar cuando se tenga fotos reales. */}
                <Image 
                 src={buildImageUrl("", "proposito1.png", 1788973355)}
@@ -95,10 +95,10 @@ export default function NosotrosPage() {
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-cb-navy/90 via-cb-navy/30 to-transparent"></div>
+              <div className="absolute inset-0 bg-gradient-to-t from-cb-dark/90 via-cb-purple/25 to-transparent"></div>
               <div className="absolute bottom-8 left-8 right-8">
                 <p className="text-2xl font-arsenica font-bold text-white mb-2">Creatividad y Estrategia</p>
-                <p className="text-cb-lavender-light font-medium">De la visión a la realidad.</p>
+                <p className="text-cb-yellow font-medium">De la visión a la realidad.</p>
               </div>
             </ScrollAnimator>
           </div>
