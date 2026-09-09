@@ -120,47 +120,47 @@ export default async function PortfolioCategoryPage({ params }: { params: { slug
       </section>
 
       {/* 3. Propuesta de Valor Dinámica (Depende si es Evento o Servicio) */}
-      <section className="bg-cb-lavender-light/20 dark:bg-white/5 py-20 lg:py-28 mt-12 border-y border-cb-lavender-light/35 dark:border-white/10">
+      <section className="mt-4 border-y border-cb-lavender-light/35 bg-cb-lavender-light/20 py-10 dark:border-white/10 dark:bg-white/5 lg:py-12">
         <ScrollAnimator animation="fadeInUp" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="font-arsenica text-4xl lg:text-5xl font-bold mb-12">
+          <h2 className="mb-6 font-arsenica text-3xl font-bold lg:text-4xl">
             {isEvento ? "¿Por qué documentar este momento?" : "¿Por qué invertir en tu imagen?"}
           </h2>
           
-          <div className="grid md:grid-cols-3 gap-8 bg-white/55 dark:bg-white/5 backdrop-blur-sm p-6 sm:p-8 lg:p-10 rounded-[2rem] border border-cb-lavender-light/30 dark:border-white/10 shadow-[0_18px_45px_rgba(15,19,55,0.08)]">
+          <div className="grid gap-4 rounded-2xl border border-cb-lavender-light/30 bg-white/55 p-4 shadow-[0_14px_35px_rgba(15,19,55,0.08)] backdrop-blur-sm dark:border-white/10 dark:bg-white/5 md:grid-cols-3 sm:p-5">
             {isEvento ? (
                <>
-                <div className="bg-cb-white dark:bg-cb-navy p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow">
-                  <Heart className="w-12 h-12 text-cb-purple mb-6 mx-auto" />
-                  <h3 className="font-bold text-xl mb-3">Emoción Intacta</h3>
-                  <p className="text-cb-dark/90 dark:text-cb-white/70">Los recuerdos se desvanecen, pero una fotografía captura el sentimiento exacto para que lo revivas una y otra vez.</p>
+                <div className="rounded-xl bg-cb-white p-5 shadow-sm transition-shadow hover:shadow-lg dark:bg-cb-navy">
+                  <Heart className="mx-auto mb-3 h-8 w-8 text-cb-purple dark:text-cb-yellow" />
+                  <h3 className="mb-2 text-lg font-bold">Emoción Intacta</h3>
+                  <p className="text-sm leading-relaxed text-cb-dark/90 dark:text-cb-white/70">Los recuerdos se desvanecen, pero una fotografía captura el sentimiento exacto para que lo revivas una y otra vez.</p>
                 </div>
-                <div className="bg-cb-white dark:bg-cb-navy p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow">
-                  <Star className="w-12 h-12 text-cb-purple mb-6 mx-auto" />
-                  <h3 className="font-bold text-xl mb-3">Detalles Únicos</h3>
-                  <p className="text-cb-dark/90 dark:text-cb-white/70">Todo en lo que has invertido tiempo y amor merece quedar plasmado: las miradas, la decoración y las sonrisas.</p>
+                <div className="rounded-xl bg-cb-white p-5 shadow-sm transition-shadow hover:shadow-lg dark:bg-cb-navy">
+                  <Star className="mx-auto mb-3 h-8 w-8 text-cb-purple dark:text-cb-yellow" />
+                  <h3 className="mb-2 text-lg font-bold">Detalles Únicos</h3>
+                  <p className="text-sm leading-relaxed text-cb-dark/90 dark:text-cb-white/70">Todo en lo que has invertido tiempo y amor merece quedar plasmado: las miradas, la decoración y las sonrisas.</p>
                 </div>
-                <div className="bg-cb-white dark:bg-cb-navy p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow">
-                  <Award className="w-12 h-12 text-cb-purple mb-6 mx-auto" />
-                  <h3 className="font-bold text-xl mb-3">Legado Familiar</h3>
-                  <p className="text-cb-dark/90 dark:text-cb-white/70">Estás creando el archivo visual que tus hijos y nietos verán en el futuro para conectar con su historia.</p>
+                <div className="rounded-xl bg-cb-white p-5 shadow-sm transition-shadow hover:shadow-lg dark:bg-cb-navy">
+                  <Award className="mx-auto mb-3 h-8 w-8 text-cb-purple dark:text-cb-yellow" />
+                  <h3 className="mb-2 text-lg font-bold">Legado Familiar</h3>
+                  <p className="text-sm leading-relaxed text-cb-dark/90 dark:text-cb-white/70">Estás creando el archivo visual que tus hijos y nietos verán en el futuro para conectar con su historia.</p>
                 </div>
                </>
             ) : (
                <>
-                <div className="bg-cb-white dark:bg-cb-navy p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow">
-                  <CheckCircle2 className="w-12 h-12 text-cb-purple mb-6 mx-auto" />
-                  <h3 className="font-bold text-xl mb-3">Profesionalismo Total</h3>
-                  <p className="text-cb-dark/90 dark:text-cb-white/70">Como te ven te perciben. Una imagen de alta calidad eleva el valor percibido de tus productos y servicios instantáneamente.</p>
+                <div className="rounded-xl bg-cb-white p-5 shadow-sm transition-shadow hover:shadow-lg dark:bg-cb-navy">
+                  <CheckCircle2 className="mx-auto mb-3 h-8 w-8 text-cb-purple dark:text-cb-yellow" />
+                  <h3 className="mb-2 text-lg font-bold">Profesionalismo Total</h3>
+                  <p className="text-sm leading-relaxed text-cb-dark/90 dark:text-cb-white/70">Como te ven te perciben. Una imagen de alta calidad eleva el valor percibido de tus productos y servicios instantáneamente.</p>
                 </div>
-                <div className="bg-cb-white dark:bg-cb-navy p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow">
-                  <Star className="w-12 h-12 text-cb-purple mb-6 mx-auto" />
-                  <h3 className="font-bold text-xl mb-3">Diferenciación</h3>
-                  <p className="text-cb-dark/90 dark:text-cb-white/70">En un mercado saturado, destacar es vital. Te ayudamos a crear un estilo visual que tu competencia no podrá copiar.</p>
+                <div className="rounded-xl bg-cb-white p-5 shadow-sm transition-shadow hover:shadow-lg dark:bg-cb-navy">
+                  <Star className="mx-auto mb-3 h-8 w-8 text-cb-purple dark:text-cb-yellow" />
+                  <h3 className="mb-2 text-lg font-bold">Diferenciación</h3>
+                  <p className="text-sm leading-relaxed text-cb-dark/90 dark:text-cb-white/70">En un mercado saturado, destacar es vital. Te ayudamos a crear un estilo visual que tu competencia no podrá copiar.</p>
                 </div>
-                <div className="bg-cb-white dark:bg-cb-navy p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow">
-                  <Award className="w-12 h-12 text-cb-purple mb-6 mx-auto" />
-                  <h3 className="font-bold text-xl mb-3">Confianza Rápida</h3>
-                  <p className="text-cb-dark/90 dark:text-cb-white/70">Tus clientes potenciales confiarán en tu marca y tomarán decisiones de compra más rápido al ver fotos que inspiran calidad.</p>
+                <div className="rounded-xl bg-cb-white p-5 shadow-sm transition-shadow hover:shadow-lg dark:bg-cb-navy">
+                  <Award className="mx-auto mb-3 h-8 w-8 text-cb-purple dark:text-cb-yellow" />
+                  <h3 className="mb-2 text-lg font-bold">Confianza Rápida</h3>
+                  <p className="text-sm leading-relaxed text-cb-dark/90 dark:text-cb-white/70">Tus clientes potenciales confiarán en tu marca y tomarán decisiones de compra más rápido al ver fotos que inspiran calidad.</p>
                 </div>
                </>
             )}
