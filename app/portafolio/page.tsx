@@ -173,22 +173,25 @@ export default async function PortafolioPage() {
       </section>
 
       {/* Video destacado */}
-      <section className="bg-cb-white px-4 py-14 dark:bg-cb-dark sm:px-6 lg:px-8 lg:py-20">
-        <div className="mx-auto max-w-6xl">
-          <ScrollAnimator animation="fadeInUp" className="mb-8 text-center">
-            <span className="mb-3 inline-block text-sm font-semibold uppercase tracking-[0.24em] text-cb-purple dark:text-cb-yellow">
+      <section className="bg-cb-white px-4 py-12 dark:bg-cb-dark sm:px-6 lg:px-8 lg:py-16">
+        <div className="mx-auto grid max-w-6xl items-center gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12">
+          <ScrollAnimator animation="fadeInLeft">
+            <span className="mb-3 inline-block text-xs font-semibold uppercase tracking-[0.22em] text-cb-purple dark:text-cb-yellow sm:text-sm">
               Una historia en movimiento
             </span>
-            <h2 className="font-arsenica text-3xl font-bold leading-tight text-cb-dark dark:text-cb-white sm:text-4xl lg:text-5xl">
-              Video del evento
+            <h2 className="font-arsenica text-3xl font-bold leading-tight text-cb-dark dark:text-cb-white sm:text-4xl">
+              Vuelve a sentirlo, no solo a recordarlo
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-cb-dark/70 dark:text-cb-white/70 sm:text-lg">
-              Revive cada emoción a través de una producción audiovisual creada para conservar la esencia de ese día.
+            <p className="mt-4 text-base leading-relaxed text-cb-dark/75 dark:text-cb-white/70">
+              Las fotografías guardan instantes; un video te devuelve las voces, las miradas y la emoción de ese día. Creamos una película auténtica de tu evento para que puedas revivirla, compartirla y convertirla en parte de tu historia para siempre.
+            </p>
+            <p className="mt-4 font-semibold text-cb-purple dark:text-cb-yellow">
+              Dale play e imagina cómo se vería tu propia historia.
             </p>
           </ScrollAnimator>
 
           <ScrollAnimator animation="scaleIn" delay={120}>
-            <div className="overflow-hidden rounded-2xl border border-cb-purple/20 bg-cb-navy shadow-[0_24px_60px_rgba(90,31,140,0.22)] dark:border-cb-yellow/20 sm:rounded-3xl">
+            <div className="overflow-hidden rounded-2xl border border-cb-purple/20 bg-cb-navy shadow-[0_20px_45px_rgba(90,31,140,0.2)] dark:border-cb-yellow/20">
               <div className="aspect-video w-full">
                 <iframe
                   className="h-full w-full"
