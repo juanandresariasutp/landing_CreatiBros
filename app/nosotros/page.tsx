@@ -105,17 +105,17 @@ export default function NosotrosPage() {
         </div>
       </section>
 
-      {/* Los Fundadores */}
-      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <ScrollAnimator animation="fadeInUp" className="text-center mb-12 lg:mb-16">
-          <h2 className="font-arsenica text-4xl lg:text-5xl font-bold mb-4">Conoce al Equipo</h2>
+      {/* Equipo */}
+      <section className="py-14 lg:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <ScrollAnimator animation="fadeInUp" className="text-center mb-10 lg:mb-12">
+          <h2 className="font-arsenica text-3xl lg:text-4xl font-bold mb-3">Conoce al Equipo</h2>
           <div className="w-24 h-1 bg-cb-purple mx-auto rounded-full"></div>
         </ScrollAnimator>
 
-        <div className="grid md:grid-cols-3 gap-8 lg:gap-10">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-6 items-start">
           {/* Juan Andrés Arias */}
           <ScrollAnimator animation="fadeInLeft" delay={80}><div className="group flex flex-col items-center text-center">
-            <div className="relative w-48 h-48 md:w-52 md:h-52 lg:w-56 lg:h-56 mb-6 rounded-full overflow-hidden shadow-xl border-4 border-cb-white dark:border-cb-dark transition-transform duration-500 group-hover:scale-105">
+            <div className="relative w-40 h-40 lg:w-44 lg:h-44 mb-5 rounded-full overflow-hidden shadow-xl border-4 border-cb-white dark:border-cb-dark transition-transform duration-500 group-hover:scale-105">
               <Image 
                 src={buildImageUrl("", "juan.jpg")}
                 alt="Juan Andrés Arias"
@@ -123,18 +123,18 @@ export default function NosotrosPage() {
                 className="object-cover"
               />
             </div>
-            <h3 className="font-arsenica text-2xl md:text-3xl font-bold mb-2">Juan Andrés Arias</h3>
-            <p className="text-cb-purple font-medium mb-4 uppercase tracking-wider text-sm">
+            <h3 className="font-arsenica text-xl lg:text-2xl font-bold mb-2">Juan Andrés Arias</h3>
+            <p className="text-cb-purple dark:text-cb-yellow font-medium mb-3 uppercase tracking-wider text-xs">
               Fotógrafo / Ingeniero de Sistemas
             </p>
-            <p className="text-cb-dark/80 dark:text-cb-white/80 leading-relaxed max-w-sm text-sm md:text-[15px]">
+            <p className="text-cb-dark/75 dark:text-cb-white/75 leading-relaxed max-w-sm text-sm">
               Con más de <strong>6 años de experiencia</strong> en el cubrimiento de eventos y 2 años como realizador audiovisual. Su perfil técnico como <strong>Ingeniero de Sistemas y Computación</strong> le permite integrar tecnología y eficiencia en estrategias de marketing digital de alto impacto.
             </p>
           </div></ScrollAnimator>
 
           {/* Andrés Camilo Trochez */}
           <ScrollAnimator animation="fadeInRight" delay={150}><div className="group flex flex-col items-center text-center">
-            <div className="relative w-48 h-48 md:w-52 md:h-52 lg:w-56 lg:h-56 mb-6 rounded-full overflow-hidden shadow-xl border-4 border-cb-white dark:border-cb-dark transition-transform duration-500 group-hover:scale-105">
+            <div className="relative w-40 h-40 lg:w-44 lg:h-44 mb-5 rounded-full overflow-hidden shadow-xl border-4 border-cb-white dark:border-cb-dark transition-transform duration-500 group-hover:scale-105">
               <Image 
                 src={buildImageUrl("", "camilo1.jpg")}
                 alt="Andrés Camilo Trochez"
@@ -142,18 +142,18 @@ export default function NosotrosPage() {
                 className="object-cover"
               />
             </div>
-            <h3 className="font-arsenica text-2xl md:text-3xl font-bold mb-2">Andrés Camilo Trochez</h3>
-            <p className="text-cb-purple font-medium mb-4 uppercase tracking-wider text-sm">
+            <h3 className="font-arsenica text-xl lg:text-2xl font-bold mb-2">Andrés Camilo Trochez</h3>
+            <p className="text-cb-purple dark:text-cb-yellow font-medium mb-3 uppercase tracking-wider text-xs">
               Fotógrafo / Realizador Audiovisual
             </p>
-            <p className="text-cb-dark/80 dark:text-cb-white/80 leading-relaxed max-w-sm text-sm md:text-[15px]">
+            <p className="text-cb-dark/75 dark:text-cb-white/75 leading-relaxed max-w-sm text-sm">
               Con <strong>más de 5 años de experiencia</strong> en el sector de la recreación, aporta un enfoque creativo y dinámico para dar solución a necesidades logísticas, desarrollando propuestas innovadoras que conectan de manera efectiva con cada proyecto y su público.
             </p>
           </div></ScrollAnimator>
 
           {/* Tania Camila Arango */}
           <ScrollAnimator animation="fadeInUp" delay={220}><div className="group flex flex-col items-center text-center">
-            <div className="relative w-48 h-48 md:w-52 md:h-52 lg:w-56 lg:h-56 mb-6 rounded-full overflow-hidden shadow-xl border-4 border-cb-white dark:border-cb-dark transition-transform duration-500 group-hover:scale-105">
+            <div className="relative w-40 h-40 lg:w-44 lg:h-44 mb-5 rounded-full overflow-hidden shadow-xl border-4 border-cb-white dark:border-cb-dark transition-transform duration-500 group-hover:scale-105">
               <Image 
                 src={buildImageUrl("", "tania.jpg")}
                 alt="Tania Camila Arango"
@@ -161,12 +161,27 @@ export default function NosotrosPage() {
                 className="object-cover"
               />
             </div>
-            <h3 className="font-arsenica text-2xl md:text-3xl font-bold mb-2">Tania Camila Arango</h3>
-            <p className="text-cb-purple font-medium mb-4 uppercase tracking-wider text-sm">
+            <h3 className="font-arsenica text-xl lg:text-2xl font-bold mb-2">Tania Camila Arango</h3>
+            <p className="text-cb-purple dark:text-cb-yellow font-medium mb-3 uppercase tracking-wider text-xs">
               Fotógrafa / Dirección Creativa
             </p>
-            <p className="text-cb-dark/80 dark:text-cb-white/80 leading-relaxed max-w-sm text-sm md:text-[15px]">
+            <p className="text-cb-dark/75 dark:text-cb-white/75 leading-relaxed max-w-sm text-sm">
               Su mirada estética y sensibilidad visual aportan una dirección creativa sólida en cada proyecto, cuidando que cada imagen transmita identidad, emoción y conexión real con la audiencia.
+            </p>
+          </div></ScrollAnimator>
+
+          {/* Juan José Torres */}
+          <ScrollAnimator animation="fadeInRight" delay={290}><div className="group flex flex-col items-center text-center">
+            <div className="relative w-40 h-40 lg:w-44 lg:h-44 mb-5 rounded-full overflow-hidden shadow-xl border-4 border-cb-white dark:border-cb-dark bg-gradient-to-br from-cb-purple to-cb-navy flex items-center justify-center transition-transform duration-500 group-hover:scale-105">
+              <span className="font-arsenica text-5xl font-bold text-cb-yellow" aria-hidden="true">JJ</span>
+              <span className="sr-only">Fotografía pendiente de Juan José Torres</span>
+            </div>
+            <h3 className="font-arsenica text-xl lg:text-2xl font-bold mb-2">Juan José Torres</h3>
+            <p className="text-cb-purple dark:text-cb-yellow font-medium mb-3 uppercase tracking-wider text-xs">
+              Equipo Creativo
+            </p>
+            <p className="text-cb-dark/75 dark:text-cb-white/75 leading-relaxed max-w-sm text-sm">
+              Forma parte del equipo CreatiBros, aportando ideas, compromiso y una mirada colaborativa al desarrollo de proyectos y experiencias para nuestros clientes.
             </p>
           </div></ScrollAnimator>
         </div>
