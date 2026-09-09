@@ -35,7 +35,7 @@ const services = [
 
 export function Services() {
   return (
-    <section id="servicios" className="py-24 bg-cb-white dark:bg-cb-dark/50">
+    <section id="servicios" className="py-24 bg-gradient-to-br from-cb-cream via-cb-yellow/15 to-cb-purple/10 dark:from-cb-navy/35 dark:via-cb-dark dark:to-cb-purple/15 border-y border-cb-purple/15 dark:border-cb-yellow/10 transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <ScrollAnimator animation="fadeInUp" delay={40} className="text-center max-w-3xl mx-auto mb-16">
           <span className="text-cb-purple font-semibold tracking-wider uppercase text-sm">
