@@ -193,7 +193,7 @@ export function Navbar() {
               href={whatsappUrl}
               target={isWhatsappLink ? "_blank" : undefined}
               rel={isWhatsappLink ? "noopener noreferrer" : undefined}
-              className="bg-cb-yellow hover:bg-cb-purple text-cb-dark hover:text-cb-white px-5 xl:px-7 py-3 rounded-full text-base font-bold transition-all duration-300 hover:scale-105 shadow-md"
+              className="bg-cb-yellow hover:bg-cb-dark text-cb-dark hover:text-cb-yellow px-5 xl:px-7 py-3 rounded-full text-base font-bold transition-all duration-300 hover:-translate-y-0.5 hover:ring-2 hover:ring-cb-yellow hover:ring-offset-2 hover:ring-offset-cb-purple shadow-md hover:shadow-[0_10px_28px_rgba(13,13,13,0.35)]"
             >
               Contacto
             </a>
@@ -293,7 +293,7 @@ export function Navbar() {
             href={whatsappUrl}
             target={isWhatsappLink ? "_blank" : undefined}
             rel={isWhatsappLink ? "noopener noreferrer" : undefined}
-            className="bg-cb-yellow hover:bg-cb-purple text-cb-dark hover:text-cb-white px-5 py-3 rounded-md text-center text-base font-semibold mt-2 transition-colors"
+            className="bg-cb-yellow hover:bg-cb-dark text-cb-dark hover:text-cb-yellow px-5 py-3 rounded-md text-center text-base font-semibold mt-2 transition-all hover:ring-2 hover:ring-cb-yellow"
             onClick={() => setIsOpen(false)}
           >
             Contáctanos
