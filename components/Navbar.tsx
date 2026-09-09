@@ -128,30 +128,30 @@ export function Navbar() {
                     
                     {/* Dropdown Menu modificado con PUENTE INVISIBLE para evitar cierre al mover el ratón */}
                     <div className="absolute top-full left-1/2 -translate-x-1/2 pt-4 w-[500px] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0 pointer-events-none group-hover:pointer-events-auto">
-                      <div className="relative bg-cb-white/95 dark:bg-cb-purple/95 backdrop-blur-xl border border-cb-lavender-light/30 dark:border-cb-white/15 rounded-2xl shadow-xl p-6 flex gap-8">
+                      <div className="relative bg-cb-white dark:bg-[#21102f] border border-cb-purple/20 dark:border-cb-yellow/35 rounded-2xl shadow-[0_22px_55px_rgba(0,0,0,0.35)] p-6 flex gap-8">
                         {/* THE FIX: Puente invisible rellenando el hueco entre el botón y el menù para q no pierda el hover */}
                         <div className="absolute -top-6 left-0 w-full h-8 bg-transparent"></div>
                         
-                        <div className="absolute -top-[9px] left-1/2 -translate-x-1/2 w-4 h-4 bg-cb-white/95 dark:bg-cb-purple/95 border-l border-t border-cb-lavender-light/30 dark:border-cb-white/15 rotate-45 pointer-events-none"></div>
+                        <div className="absolute -top-[9px] left-1/2 -translate-x-1/2 w-4 h-4 bg-cb-white dark:bg-[#21102f] border-l border-t border-cb-purple/20 dark:border-cb-yellow/35 rotate-45 pointer-events-none"></div>
                         
                         <div className="flex-1">
-                          <h4 className="font-arsenica font-bold text-cb-dark dark:text-cb-white border-b border-cb-lavender-light/30 dark:border-cb-white/10 pb-2 mb-3 text-lg">Eventos</h4>
+                          <h4 className="font-arsenica font-bold text-cb-dark dark:text-cb-yellow border-b border-cb-purple/20 dark:border-cb-yellow/25 pb-2 mb-3 text-lg">Eventos</h4>
                           <ul className="space-y-2">
                             {eventos.map(item => (
                               <li key={item.slug}>
-                                <Link href={`/portafolio/${item.slug}`} className="block text-cb-dark/70 dark:text-cb-white/70 hover:text-cb-purple dark:hover:text-cb-purple transition-colors py-1 text-sm font-medium">
+                                <Link href={`/portafolio/${item.slug}`} className="block text-cb-dark/75 dark:text-cb-white/90 hover:text-cb-purple dark:hover:text-cb-yellow transition-colors py-1 text-sm font-medium">
                                   {item.title}
                                 </Link>
                               </li>
                             ))}
                           </ul>
                         </div>
-                        <div className="flex-1 border-l border-cb-lavender-light/30 dark:border-cb-white/10 pl-8">
-                          <h4 className="font-arsenica font-bold text-cb-dark dark:text-cb-white border-b border-cb-lavender-light/30 dark:border-cb-white/10 pb-2 mb-3 text-lg">Servicios</h4>
+                        <div className="flex-1 border-l border-cb-purple/20 dark:border-cb-yellow/25 pl-8">
+                          <h4 className="font-arsenica font-bold text-cb-dark dark:text-cb-yellow border-b border-cb-purple/20 dark:border-cb-yellow/25 pb-2 mb-3 text-lg">Servicios</h4>
                           <ul className="space-y-2">
                             {servicios.map(item => (
                               <li key={item.slug}>
-                                <Link href={`/portafolio/${item.slug}`} className="block text-cb-dark/70 dark:text-cb-white/70 hover:text-cb-purple dark:hover:text-cb-purple transition-colors py-1 text-sm font-medium">
+                                <Link href={`/portafolio/${item.slug}`} className="block text-cb-dark/75 dark:text-cb-white/90 hover:text-cb-purple dark:hover:text-cb-yellow transition-colors py-1 text-sm font-medium">
                                   {item.title}
                                 </Link>
                               </li>
@@ -246,26 +246,26 @@ export function Navbar() {
                   </div>
                   {mobilePortfolioOpen && (
                     <div className="grid grid-cols-2 gap-3 p-3 mt-2">
-                      <div className="bg-cb-purple/10 dark:bg-cb-purple/20 border border-cb-purple/30 dark:border-cb-purple/40 rounded-lg p-3">
-                        <span className="text-xs font-bold text-cb-purple dark:text-cb-lavender-light uppercase tracking-wider mb-3 block">Eventos</span>
+                      <div className="bg-cb-purple/10 dark:bg-[#21102f] border border-cb-purple/30 dark:border-cb-yellow/30 rounded-lg p-3">
+                        <span className="text-xs font-bold text-cb-purple dark:text-cb-yellow uppercase tracking-wider mb-3 block">Eventos</span>
                         <div className="flex flex-col gap-2">
                           {eventos.map(item => {
                             const isItemActive = pathname === `/portafolio/${item.slug}`;
                             return (
-                              <Link key={item.slug} href={`/portafolio/${item.slug}`} className={cn("text-xs font-medium border-b-2 pb-1 transition-colors", isItemActive ? "text-cb-purple dark:text-cb-lavender-light font-bold border-cb-purple dark:border-cb-lavender-light" : "text-cb-dark/80 dark:text-cb-white/80 hover:text-cb-purple dark:hover:text-cb-lavender-light border-transparent")} onClick={() => setIsOpen(false)}>
+                              <Link key={item.slug} href={`/portafolio/${item.slug}`} className={cn("text-xs font-medium border-b-2 pb-1 transition-colors", isItemActive ? "text-cb-purple dark:text-cb-yellow font-bold border-cb-purple dark:border-cb-yellow" : "text-cb-dark/80 dark:text-cb-white/90 hover:text-cb-purple dark:hover:text-cb-yellow border-transparent")} onClick={() => setIsOpen(false)}>
                                 {item.title}
                               </Link>
                             );
                           })}
                         </div>
                       </div>
-                      <div className="bg-cb-navy/10 dark:bg-cb-navy/20 border border-cb-navy/30 dark:border-cb-navy/40 rounded-lg p-3">
-                        <span className="text-xs font-bold text-cb-navy dark:text-cb-lavender-light uppercase tracking-wider mb-3 block">Servicios</span>
+                      <div className="bg-cb-navy/10 dark:bg-[#21102f] border border-cb-navy/30 dark:border-cb-yellow/30 rounded-lg p-3">
+                        <span className="text-xs font-bold text-cb-navy dark:text-cb-yellow uppercase tracking-wider mb-3 block">Servicios</span>
                         <div className="flex flex-col gap-2">
                           {servicios.map(item => {
                             const isItemActive = pathname === `/portafolio/${item.slug}`;
                             return (
-                              <Link key={item.slug} href={`/portafolio/${item.slug}`} className={cn("text-xs font-medium border-b-2 pb-1 transition-colors", isItemActive ? "text-cb-purple dark:text-cb-lavender-light font-bold border-cb-purple dark:border-cb-lavender-light" : "text-cb-dark/80 dark:text-cb-white/80 hover:text-cb-purple dark:hover:text-cb-lavender-light border-transparent")} onClick={() => setIsOpen(false)}>
+                              <Link key={item.slug} href={`/portafolio/${item.slug}`} className={cn("text-xs font-medium border-b-2 pb-1 transition-colors", isItemActive ? "text-cb-purple dark:text-cb-yellow font-bold border-cb-purple dark:border-cb-yellow" : "text-cb-dark/80 dark:text-cb-white/90 hover:text-cb-purple dark:hover:text-cb-yellow border-transparent")} onClick={() => setIsOpen(false)}>
                                 {item.title}
                               </Link>
                             );
