@@ -64,25 +64,26 @@ export default async function PortafolioPage() {
         </div>
       </section>
 
-      {/* Sección Eventos - Layout Asimétrico con Sticky Sidebar */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 border-t border-cb-dark/10 dark:border-cb-white/10">
-        <div className="flex flex-col lg:flex-row gap-12 lg:gap-20">
-          <ScrollAnimator animation="fadeInLeft" className="lg:w-1/3 flex flex-col justify-start">
-            <div className="lg:sticky lg:top-32">
-              <h2 className="font-arsenica text-4xl lg:text-5xl font-bold mb-6 leading-tight">Celebraciones <br className="hidden lg:block"/> Inolvidables</h2>
-              <p className="text-lg text-cb-dark/90 dark:text-cb-white/70 mb-8 leading-relaxed">
-                Revive la emoción de tu gran día. Cuidamos cada detalle arquitectónico de tus recuerdos para que tu inversión hoy, sea el tesoro invaluable de mañana.
-              </p>
-              <div className="hidden lg:block w-16 h-1 bg-cb-purple rounded-full"></div>
-            </div>
-          </ScrollAnimator>
-          
-          <div className="lg:w-2/3 grid grid-cols-2 gap-4 sm:gap-6 md:gap-8">
+      {/* Eventos */}
+      <section className="mx-auto max-w-[90rem] px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
+        <ScrollAnimator animation="fadeInUp" className="mx-auto mb-9 max-w-3xl text-center">
+          <span className="mb-3 inline-block text-sm font-semibold uppercase tracking-[0.24em] text-cb-purple dark:text-cb-yellow">
+            Eventos
+          </span>
+          <h2 className="font-arsenica text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">
+            Celebraciones inolvidables
+          </h2>
+          <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-cb-dark/75 dark:text-cb-white/70">
+            Conservamos la emoción y cada detalle de tus momentos más importantes para convertirlos en recuerdos que permanecen.
+          </p>
+        </ScrollAnimator>
+
+        <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-5 lg:gap-5">
             {eventos.map((categoria, index) => (
-              <ScrollAnimator key={categoria.id} animation={index % 2 === 0 ? "fadeInUp" : "fadeInRight"} delay={index * 90 + 80}>
+              <ScrollAnimator key={categoria.id} animation="fadeInUp" delay={index * 70 + 60}>
               <Link 
                 href={`/portafolio/${categoria.slug}`}
-                className={`group relative aspect-[4/5] sm:aspect-[3/4] rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 block w-full bg-cb-navy ${index % 2 !== 0 ? 'sm:mt-16' : ''}`}
+                className="group relative block aspect-[4/5] w-full overflow-hidden rounded-2xl bg-cb-navy shadow-lg transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl"
               >
                 {/* Imagen de fondo */}
                 <Image 
@@ -96,15 +97,15 @@ export default async function PortafolioPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-cb-navy/95 via-cb-navy/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-500"></div>
                 
                 {/* Contenido inferior */}
-                <div className="absolute inset-x-0 bottom-0 p-4 sm:p-8 flex flex-col justify-end transform transition-transform duration-500">
-                  <h3 className="text-xl sm:text-3xl font-bold mb-2 sm:mb-3 text-cb-white drop-shadow-md">
+                <div className="absolute inset-x-0 bottom-0 flex flex-col justify-end p-4 sm:p-5">
+                  <h3 className="mb-1 text-lg font-bold text-cb-white drop-shadow-md sm:text-xl">
                     {categoria.title}
                   </h3>
                   <div className="flex items-center gap-2 overflow-hidden">
-                    <span className="text-cb-lavender-light font-medium transform translate-y-8 opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
+                    <span className="translate-y-4 text-sm font-medium text-cb-white/80 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:text-cb-yellow group-hover:opacity-100">
                       Explorar historia
                     </span>
-                    <span className="text-cb-purple transform -translate-x-8 opacity-0 transition-all duration-500 delay-100 group-hover:translate-x-0 group-hover:opacity-100">
+                    <span className="-translate-x-3 text-cb-yellow opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100">
                       &rarr;
                     </span>
                   </div>
@@ -112,30 +113,30 @@ export default async function PortafolioPage() {
               </Link>
               </ScrollAnimator>
             ))}
-          </div>
         </div>
       </section>
 
-      {/* Sección Servicios - Diseño Alternado */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 border-t border-cb-dark/10 dark:border-cb-white/10">
-        <div className="flex flex-col lg:flex-row-reverse gap-12 lg:gap-20">
-          <ScrollAnimator animation="fadeInRight" className="lg:w-1/3 flex flex-col justify-start">
-            <div className="lg:sticky lg:top-32">
-              <h2 className="font-arsenica text-4xl lg:text-5xl font-bold mb-6 leading-tight">Marcas con <br className="hidden lg:block"/> Propósito</h2>
-              <p className="text-lg text-cb-dark/90 dark:text-cb-white/70 mb-8 leading-relaxed">
-                Eleva la percepción de tu negocio. Una dirección de arte impecable y fotografías de alta gama son la clave para atraer a tu cliente ideal y destacar en tu industria.
-              </p>
-              <div className="hidden lg:block w-16 h-1 bg-cb-purple rounded-full"></div>
-            </div>
+      {/* Marcas y servicios profesionales */}
+      <section className="border-y border-cb-purple/15 bg-gradient-to-br from-cb-yellow/10 via-cb-cream to-cb-purple/10 dark:border-cb-yellow/15 dark:from-cb-navy/45 dark:via-cb-dark dark:to-cb-purple/20">
+        <div className="mx-auto max-w-[90rem] px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
+          <ScrollAnimator animation="fadeInUp" className="mx-auto mb-9 max-w-3xl text-center">
+            <span className="mb-3 inline-block text-sm font-semibold uppercase tracking-[0.24em] text-cb-purple dark:text-cb-yellow">
+              Marcas y empresas
+            </span>
+            <h2 className="font-arsenica text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">
+              Marcas con propósito
+            </h2>
+            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-cb-dark/75 dark:text-cb-white/70">
+              Creamos imágenes con dirección de arte y una intención clara para que cada negocio conecte, destaque y eleve su presencia.
+            </p>
           </ScrollAnimator>
-          
-          <div className="lg:w-2/3 grid grid-cols-2 gap-4 sm:gap-6 md:gap-8">
+
+          <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-5 lg:gap-5">
             {servicios.map((categoria, index) => (
-              <ScrollAnimator key={categoria.id} animation={index % 2 === 0 ? "fadeInUp" : "fadeInLeft"} delay={index * 90 + 80}>
+              <ScrollAnimator key={categoria.id} animation="fadeInUp" delay={index * 70 + 60}>
               <Link 
                 href={`/portafolio/${categoria.slug}`}
-                className={`group relative aspect-[4/5] sm:aspect-[3/4] rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 block w-full bg-cb-navy ${index % 2 !== 0 ? 'sm:-mt-16' : ''}`}
-                style={{ marginTop: index % 2 !== 0 ? 'auto' : '' }}
+                className="group relative block aspect-[4/5] w-full overflow-hidden rounded-2xl bg-cb-navy shadow-lg transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl"
               >
                 {/* Imagen de fondo */}
                 <Image 
@@ -149,15 +150,15 @@ export default async function PortafolioPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-cb-navy/95 via-cb-navy/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-500"></div>
                 
                 {/* Contenido inferior */}
-                <div className="absolute inset-x-0 bottom-0 p-4 sm:p-8 flex flex-col justify-end transform transition-transform duration-500">
-                  <h3 className="text-xl sm:text-3xl font-bold mb-2 sm:mb-3 text-cb-white drop-shadow-md">
+                <div className="absolute inset-x-0 bottom-0 flex flex-col justify-end p-4 sm:p-5">
+                  <h3 className="mb-1 text-lg font-bold text-cb-white drop-shadow-md sm:text-xl">
                     {categoria.title}
                   </h3>
                   <div className="flex items-center gap-2 overflow-hidden">
-                    <span className="text-cb-lavender-light font-medium transform translate-y-8 opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
+                    <span className="translate-y-4 text-sm font-medium text-cb-white/80 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:text-cb-yellow group-hover:opacity-100">
                       Ver impacto visual
                     </span>
-                    <span className="text-cb-purple transform -translate-x-8 opacity-0 transition-all duration-500 delay-100 group-hover:translate-x-0 group-hover:opacity-100">
+                    <span className="-translate-x-3 text-cb-yellow opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100">
                       &rarr;
                     </span>
                   </div>
