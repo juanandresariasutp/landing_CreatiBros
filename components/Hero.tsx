@@ -26,7 +26,7 @@ export function Hero() {
         <div className="absolute inset-0 bg-gradient-to-l from-cb-purple/55 via-cb-purple/15 to-cb-dark/80" />
       </ScrollAnimator>
 
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16 lg:pt-32 lg:pb-20">
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-8">
         <div className="grid lg:grid-cols-[1.05fr_0.95fr] items-center gap-10 lg:gap-6">
           <div className="max-w-2xl text-left">
             <ScrollAnimator animation="fadeInUp" delay={60}>
@@ -71,7 +71,7 @@ export function Hero() {
             </ScrollAnimator>
           </div>
 
-          <ScrollAnimator animation="fadeInRight" delay={180} className="relative flex min-h-[260px] sm:min-h-[330px] lg:min-h-[500px] items-center justify-center lg:justify-end">
+          <ScrollAnimator animation="fadeInRight" delay={180} className="relative flex min-h-[240px] sm:min-h-[300px] lg:min-h-[420px] items-center justify-center lg:justify-end">
             <span className="brand-logo relative z-10 h-[190px] w-[252px] text-cb-yellow sm:h-[245px] sm:w-[325px] lg:h-[320px] lg:w-[425px] lg:mr-8 drop-shadow-[0_18px_28px_rgba(0,0,0,0.35)]" aria-label="CreatiBros" />
           </ScrollAnimator>
         </div>
