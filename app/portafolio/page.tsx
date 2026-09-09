@@ -36,7 +36,7 @@ export default async function PortafolioPage() {
   return (
     <main className="bg-cb-white dark:bg-cb-dark min-h-screen text-cb-dark dark:text-cb-white font-sans selection:bg-cb-purple selection:text-white transition-colors duration-300">
       {/* Hero Section Persuasivo */}
-      <section className="relative overflow-hidden border-b border-cb-white/10 min-h-[calc(100svh-80px)] flex items-center">
+      <section className="relative flex min-h-[420px] items-center overflow-hidden border-b border-cb-white/10 sm:min-h-[460px] lg:min-h-[520px] lg:h-[68svh] lg:max-h-[680px]">
         <div className="absolute inset-0 z-0">
           <Image
             src={portfolioHeroBg}
@@ -49,17 +49,17 @@ export default async function PortafolioPage() {
           <div className="absolute inset-0 bg-cb-dark/75" />
         </div>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 lg:py-20 w-full text-cb-white">
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-10 text-cb-white sm:px-6 md:py-12 lg:px-8 lg:py-14">
           <ScrollAnimator animation="fadeInUp" className="max-w-3xl">
             <p className="text-cb-yellow font-semibold tracking-[0.2em] uppercase text-sm mb-4 flex items-center gap-4">
               <span className="w-12 h-px bg-cb-yellow"></span>
               Nuestro Trabajo
             </p>
-            <h1 className="font-arsenica text-[clamp(3.25rem,7vw,6rem)] font-bold leading-[1.02] mb-6">
+            <h1 className="mb-5 font-arsenica text-[clamp(2.75rem,5vw,4.75rem)] font-bold leading-[1.02]">
               Instantes fugaces, <br />
               <span className="text-cb-yellow italic">legados eternos.</span>
             </h1>
-            <p className="text-lg md:text-xl text-cb-white/90 max-w-2xl leading-relaxed">
+            <p className="max-w-2xl text-base leading-relaxed text-cb-white/90 sm:text-lg md:text-xl">
               No tomamos fotografías; capturamos la esencia de tu historia. Ya sea el día más importante de tu vida o la identidad visual de tu marca, creamos imágenes que trascienden.
             </p>
           </ScrollAnimator>
