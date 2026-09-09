@@ -11,6 +11,8 @@ export const metadata = {
   description: "Explora nuestros trabajos en fotografía de bodas, quince años, retrato, gastronomía y video corporativo.",
 };
 
+export const revalidate = 300;
+
 export default async function PortafolioPage() {
   const portfolioHeroBg = buildImageUrl("", "hero-portafolio2.jpg");
   const safeFallbackCover = portfolioHeroBg;

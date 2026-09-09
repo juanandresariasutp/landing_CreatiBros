@@ -10,6 +10,8 @@ import { getCoverImageFromFolder, getImagesFromFolder } from "@/lib/cloudinary-a
 import { AgeGate } from "@/components/AgeGate";
 import { ScrollAnimator } from "@/components/ScrollAnimator";
 
+export const revalidate = 300;
+
 export function generateMetadata({ params }: { params: { slug: string } }) {
   const category = portfolioCategories.find((c) => c.slug === params.slug);
   if (!category) return { title: "No encontrado" };

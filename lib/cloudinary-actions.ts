@@ -9,22 +9,25 @@ cloudinary.config({
 export type CloudinaryFolderImage = {
   publicId: string;
   format: string;
+  version: number;
   url: string;
 };
 
-const CACHE_TTL_MS = 10 * 60 * 1000;
+const CACHE_TTL_MS = 4 * 60 * 1000;
 
 const imagesCache = new Map<string, { expiresAt: number; data: CloudinaryFolderImage[] }>();
 const coverCache = new Map<string, { expiresAt: number; data: CloudinaryFolderImage | null }>();
 
-function mapCloudinaryResource(file: { public_id: string; format: string }): CloudinaryFolderImage {
+function mapCloudinaryResource(file: { public_id: string; format: string; version: number }): CloudinaryFolderImage {
   return {
     publicId: file.public_id,
     format: file.format,
+    version: file.version,
     url: cloudinary.url(file.public_id, {
       secure: true,
       fetch_format: "auto",
       quality: "auto",
+      version: file.version,
     }),
   };
 }
@@ -86,7 +89,7 @@ export async function getCoverImageFromFolder(folderName: string): Promise<Cloud
       .execute();
 
     if (result.resources.length > 0) {
-      const cover = mapCloudinaryResource(result.resources[0] as { public_id: string; format: string });
+      const cover = mapCloudinaryResource(result.resources[0] as { public_id: string; format: string; version: number });
       coverCache.set(folderName, { expiresAt: now + CACHE_TTL_MS, data: cover });
       return cover;
     }
