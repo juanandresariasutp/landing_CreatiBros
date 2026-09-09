@@ -172,6 +172,39 @@ export default async function PortafolioPage() {
         </div>
       </section>
 
+      {/* Video destacado */}
+      <section className="bg-cb-white px-4 py-14 dark:bg-cb-dark sm:px-6 lg:px-8 lg:py-20">
+        <div className="mx-auto max-w-6xl">
+          <ScrollAnimator animation="fadeInUp" className="mb-8 text-center">
+            <span className="mb-3 inline-block text-sm font-semibold uppercase tracking-[0.24em] text-cb-purple dark:text-cb-yellow">
+              Una historia en movimiento
+            </span>
+            <h2 className="font-arsenica text-3xl font-bold leading-tight text-cb-dark dark:text-cb-white sm:text-4xl lg:text-5xl">
+              Video del evento
+            </h2>
+            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-cb-dark/70 dark:text-cb-white/70 sm:text-lg">
+              Revive cada emoción a través de una producción audiovisual creada para conservar la esencia de ese día.
+            </p>
+          </ScrollAnimator>
+
+          <ScrollAnimator animation="scaleIn" delay={120}>
+            <div className="overflow-hidden rounded-2xl border border-cb-purple/20 bg-cb-navy shadow-[0_24px_60px_rgba(90,31,140,0.22)] dark:border-cb-yellow/20 sm:rounded-3xl">
+              <div className="aspect-video w-full">
+                <iframe
+                  className="h-full w-full"
+                  src="https://www.youtube-nocookie.com/embed/iue7hL5aYQo?rel=0"
+                  title="Video del evento de CreatiBros"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                />
+              </div>
+            </div>
+          </ScrollAnimator>
+        </div>
+      </section>
+
       <Contact />
     </main>
   );
