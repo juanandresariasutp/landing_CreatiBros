@@ -85,7 +85,7 @@ export default function ClientesPage() {
     <main className="bg-cb-white dark:bg-cb-dark min-h-screen text-cb-dark dark:text-cb-white transition-colors duration-300">
       
       {/* 1. Hero Section - Enfoque en Autoridad y Confianza */}
-      <section className="relative overflow-hidden border-b border-cb-white/10 min-h-[65vh] lg:min-h-[72vh] flex items-center">
+      <section className="relative overflow-hidden border-b border-cb-white/10 min-h-[calc(100svh-80px)] flex items-center">
         <div className="absolute inset-0 z-0">
           <Image
             src={clientesHeroBg}

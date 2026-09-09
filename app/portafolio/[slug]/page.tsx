@@ -55,7 +55,7 @@ export default async function PortfolioCategoryPage({ params }: { params: { slug
 
   return (
     <AgeGate enabled={requiresAgeGate}>
-    <main className="bg-cb-white dark:bg-cb-dark pt-24 min-h-screen text-cb-dark dark:text-cb-white transition-colors duration-300">
+    <main className="bg-cb-white dark:bg-cb-dark min-h-screen text-cb-dark dark:text-cb-white transition-colors duration-300">
       
       {/* 1. Navegación Top */}
       <ScrollAnimator animation="fadeInUp" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-2">

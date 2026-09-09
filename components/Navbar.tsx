@@ -67,11 +67,11 @@ export function Navbar() {
   return (
     <header
       className={cn(
-        "fixed top-0 w-full z-50 transition-all duration-300",
+        "sticky top-0 w-full z-50 transition-all duration-300",
         isScrolled
           ? "bg-cb-white/90 dark:bg-cb-purple/95 backdrop-blur-md shadow-sm py-2"
           : isHeroTop
-            ? "bg-cb-dark/25 dark:bg-cb-purple/90 backdrop-blur-md py-3"
+            ? "bg-cb-purple dark:bg-cb-purple/95 backdrop-blur-md py-3"
             : "bg-transparent dark:bg-cb-purple/95 backdrop-blur-md py-3"
       )}
     >

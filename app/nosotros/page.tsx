@@ -16,7 +16,7 @@ export default function NosotrosPage() {
   return (
     <main className="min-h-screen pb-0 bg-cb-white dark:bg-cb-dark text-cb-dark dark:text-cb-white transition-colors duration-300">
       {/* Hero Section */}
-      <section className="relative overflow-hidden border-b border-cb-white/10 min-h-[65vh] lg:min-h-[72vh] flex items-center">
+      <section className="relative overflow-hidden border-b border-cb-white/10 min-h-[calc(100svh-80px)] flex items-center">
         <div className="absolute inset-0 z-0">
           <Image
             src={nosotrosHeroBg}

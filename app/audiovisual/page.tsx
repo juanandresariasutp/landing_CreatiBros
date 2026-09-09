@@ -41,7 +41,7 @@ export default function AudiovisualPage() {
   return (
     <main className="bg-cb-white dark:bg-cb-dark min-h-screen pb-12 text-cb-dark dark:text-cb-white selection:bg-cb-purple selection:text-white transition-colors duration-300">
       {/* Hero Section */}
-      <section className="relative overflow-hidden border-b border-cb-white/10 min-h-[70vh] lg:min-h-[80vh] flex items-center">
+      <section className="relative overflow-hidden border-b border-cb-white/10 min-h-[calc(100svh-80px)] flex items-center">
         <div className="absolute inset-0 z-0">
           <Image
             src={audiovisualHeroBg}
