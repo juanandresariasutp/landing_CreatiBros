@@ -163,10 +163,10 @@ export default function NosotrosPage() {
             </div>
             <h3 className="font-arsenica text-xl lg:text-2xl font-bold mb-2">Tania Camila Arango</h3>
             <p className="text-cb-purple dark:text-cb-yellow font-medium mb-3 uppercase tracking-wider text-xs">
-              Fotógrafa / Dirección Creativa
+              Directora Creativa | Estratega Digital
             </p>
             <p className="text-cb-dark/75 dark:text-cb-white/75 leading-relaxed max-w-sm text-sm">
-              Su mirada estética y sensibilidad visual aportan una dirección creativa sólida en cada proyecto, cuidando que cada imagen transmita identidad, emoción y conexión real con la audiencia.
+              Con 4 años de experiencia creando estrategias, contenido y marcas que conectan. Me gusta convertir ideas en conceptos que se sienten, se entienden y generan conversación. Combino estrategia, creatividad y una mirada muy humana y sensible para construir proyectos digitales con propósito y personalidad.
             </p>
           </div></ScrollAnimator>
 
