@@ -90,7 +90,7 @@ export default function NosotrosPage() {
             <ScrollAnimator animation="fadeInRight" delay={120} className="relative aspect-square md:aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl group">
                {/* Imagen representativa del eje cafetero o trabajando. Reemplazar cuando se tenga fotos reales. */}
                <Image 
-                src={buildImageUrl("", "proposito1.png")}
+                src={buildImageUrl("", "proposito1.png", 1788973355)}
                 alt="Creatibros trabajando en el Eje Cafetero"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-105"

@@ -6,7 +6,7 @@
  * return `https://res.cloudinary.com/${cloudName}/image/upload/f_auto,q_auto/v1/${folder}/${filename}`;
  */
 
-export function buildImageUrl(folder: string, filename: string): string {
+export function buildImageUrl(folder: string, filename: string, version: number | string = 1): string {
   const cloudName = process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME;
   
   if (!cloudName || cloudName === "") {
@@ -15,7 +15,7 @@ export function buildImageUrl(folder: string, filename: string): string {
   }
 
   const path = folder ? `${folder}/${filename}` : filename;
-  return `https://res.cloudinary.com/${cloudName}/image/upload/f_auto,q_auto/v1/${path}`;
+  return `https://res.cloudinary.com/${cloudName}/image/upload/f_auto,q_auto/v${version}/${path}`;
 }
 
 export function buildVideoUrl(folder: string, filename: string): string {
