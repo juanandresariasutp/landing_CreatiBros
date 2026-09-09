@@ -47,17 +47,17 @@ export default async function PortafolioPage() {
           <div className="absolute inset-0 bg-cb-dark/75" />
         </div>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32 w-full text-cb-white">
-          <ScrollAnimator animation="fadeInUp" className="max-w-4xl">
-            <p className="text-cb-yellow font-semibold tracking-[0.2em] uppercase text-sm mb-6 flex items-center gap-4">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 lg:py-20 w-full text-cb-white">
+          <ScrollAnimator animation="fadeInUp" className="max-w-3xl">
+            <p className="text-cb-yellow font-semibold tracking-[0.2em] uppercase text-sm mb-4 flex items-center gap-4">
               <span className="w-12 h-px bg-cb-yellow"></span>
               Nuestro Trabajo
             </p>
-            <h1 className="font-arsenica text-5xl md:text-7xl lg:text-8xl font-bold leading-[1.1] mb-8">
+            <h1 className="font-arsenica text-[clamp(3.25rem,7vw,6rem)] font-bold leading-[1.02] mb-6">
               Instantes fugaces, <br />
               <span className="text-cb-yellow italic">legados eternos.</span>
             </h1>
-            <p className="text-xl md:text-2xl text-cb-white/90 max-w-2xl leading-relaxed">
+            <p className="text-lg md:text-xl text-cb-white/90 max-w-2xl leading-relaxed">
               No tomamos fotografías; capturamos la esencia de tu historia. Ya sea el día más importante de tu vida o la identidad visual de tu marca, creamos imágenes que trascienden.
             </p>
           </ScrollAnimator>
