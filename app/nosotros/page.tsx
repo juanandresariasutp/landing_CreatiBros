@@ -155,7 +155,7 @@ export default function NosotrosPage() {
           <ScrollAnimator animation="fadeInUp" delay={220}><div className="group flex flex-col items-center text-center">
             <div className="relative w-40 h-40 lg:w-44 lg:h-44 mb-5 rounded-full overflow-hidden shadow-xl border-4 border-cb-white dark:border-cb-dark transition-transform duration-500 group-hover:scale-105">
               <Image 
-                src={buildImageUrl("", "tania.jpg")}
+                src={buildImageUrl("", "tania.png", 1788977031)}
                 alt="Tania Camila Arango"
                 fill
                 className="object-cover"
