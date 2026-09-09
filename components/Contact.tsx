@@ -93,7 +93,7 @@ ${formData.mensaje}`;
               <div className="space-y-6">
                 <ScrollAnimator animation="fadeInUp" delay={140}>
                   <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-cb-lavender-light/50 dark:bg-cb-white/5 rounded-full flex items-center justify-center text-cb-purple">
+                    <div className="w-12 h-12 bg-cb-yellow rounded-full flex items-center justify-center text-cb-dark">
                       <MessageCircle className="w-6 h-6" />
                     </div>
                     <div>
@@ -105,7 +105,7 @@ ${formData.mensaje}`;
                 
                 <ScrollAnimator animation="fadeInUp" delay={220}>
                   <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-cb-lavender-light/50 dark:bg-cb-white/5 rounded-full flex items-center justify-center text-cb-purple">
+                    <div className="w-12 h-12 bg-cb-yellow rounded-full flex items-center justify-center text-cb-dark">
                       <Mail className="w-6 h-6" />
                     </div>
                     <div>
@@ -117,7 +117,7 @@ ${formData.mensaje}`;
 
                 <ScrollAnimator animation="fadeInUp" delay={300}>
                   <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-cb-lavender-light/50 dark:bg-cb-white/5 rounded-full flex items-center justify-center text-cb-purple">
+                    <div className="w-12 h-12 bg-cb-yellow rounded-full flex items-center justify-center text-cb-dark">
                       <MapPin className="w-6 h-6" />
                     </div>
                     <div>
@@ -235,7 +235,7 @@ ${formData.mensaje}`;
 
               <button
                 type="submit"
-                className="w-full group flex items-center justify-center gap-2 bg-cb-purple hover:bg-cb-navy text-cb-white px-8 py-4 rounded-lg text-lg font-medium transition-colors"
+                className="w-full group flex items-center justify-center gap-2 bg-cb-yellow hover:bg-cb-purple text-cb-dark hover:text-cb-white px-8 py-4 rounded-lg text-lg font-semibold transition-colors"
               >
                 Enviar por WhatsApp
                 <Send className="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />

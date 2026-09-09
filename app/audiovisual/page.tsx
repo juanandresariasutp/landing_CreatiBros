@@ -39,7 +39,7 @@ export default function AudiovisualPage() {
   ].filter(Boolean);
 
   return (
-    <main className="bg-cb-white dark:bg-cb-dark min-h-screen pt-24 pb-12 text-cb-dark dark:text-cb-white selection:bg-cb-purple selection:text-white transition-colors duration-300">
+    <main className="bg-cb-white dark:bg-cb-dark min-h-screen pb-12 text-cb-dark dark:text-cb-white selection:bg-cb-purple selection:text-white transition-colors duration-300">
       {/* Hero Section */}
       <section className="relative overflow-hidden border-b border-cb-white/10 min-h-[70vh] lg:min-h-[80vh] flex items-center">
         <div className="absolute inset-0 z-0">
@@ -56,14 +56,14 @@ export default function AudiovisualPage() {
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32 w-full text-cb-white text-center">
           <ScrollAnimator animation="fadeInUp" className="max-w-4xl mx-auto">
-            <p className="text-cb-lavender-light font-semibold tracking-[0.2em] uppercase text-sm mb-6 flex items-center justify-center gap-4">
-              <span className="w-12 h-px bg-cb-lavender-light"></span>
+            <p className="text-cb-yellow font-semibold tracking-[0.2em] uppercase text-sm mb-6 flex items-center justify-center gap-4">
+              <span className="w-12 h-px bg-cb-yellow"></span>
               Producción Audiovisual
-              <span className="w-12 h-px bg-cb-lavender-light"></span>
+              <span className="w-12 h-px bg-cb-yellow"></span>
             </p>
             <h1 className="font-arsenica text-5xl md:text-7xl lg:text-8xl font-bold leading-[1.1] mb-8">
               Dale movimiento <br />
-              <span className="text-cb-lavender-light italic">a tu marca.</span>
+              <span className="text-cb-yellow italic">a tu marca.</span>
             </h1>
             <p className="text-xl md:text-2xl text-cb-white/90 max-w-2xl mx-auto leading-relaxed">
               Desde piezas cinematográficas hasta el impacto del formato vertical. Creamos videos que cuentan historias y generan resultados.

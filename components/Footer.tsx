@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 import { Instagram, ArrowUpRight, Mail, Phone } from "lucide-react";
 
 export function Footer() {
@@ -13,14 +12,12 @@ export function Footer() {
           
           {/* Logo y descripción */}
           <div className="col-span-1 md:col-span-5 lg:col-span-4">
-            <Link href="/" className="mb-6 group inline-flex">
-              <Image
-                src="/creatibros-logo.svg"
-                alt="Logo Creatibros"
-                width={320}
-                height={90}
-                className="h-14 md:h-16 w-auto transition-transform duration-300 group-hover:scale-[1.02]"
-              />
+            <Link
+              href="/"
+              aria-label="CreatiBros - Inicio"
+              className="mb-6 inline-flex text-cb-yellow transition-transform duration-300 hover:scale-105"
+            >
+              <span className="brand-logo h-24 w-32 md:h-28 md:w-36" aria-hidden="true" />
             </Link>
             <p className="text-cb-white/60 leading-relaxed mb-8 max-w-sm text-lg font-light">
               Inmortalizamos lo que importa. Estudio creativo, fotografía y producción audiovisual de alto impacto.
@@ -30,17 +27,17 @@ export function Footer() {
                 href="https://instagram.com/_avenue.vitae_" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="w-12 h-12 rounded-full border border-cb-white/10 flex items-center justify-center hover:bg-cb-purple hover:border-cb-purple hover:-translate-y-1 transition-all duration-300 group"
+                className="w-12 h-12 rounded-full border border-cb-yellow/50 flex items-center justify-center hover:bg-cb-yellow hover:border-cb-yellow hover:-translate-y-1 transition-all duration-300 group"
                 aria-label="Instagram"
               >
-                <Instagram className="w-5 h-5 text-cb-white/80 group-hover:text-cb-white" />
+                <Instagram className="w-5 h-5 text-cb-yellow group-hover:text-cb-dark" />
               </a>
             </div>
           </div>
 
           {/* Enlaces Rápidos */}
           <div className="col-span-1 md:col-span-3 lg:col-span-3 lg:col-start-6">
-            <h4 className="font-arsenica text-xl font-bold mb-6 text-cb-white">Navegación</h4>
+            <h4 className="font-arsenica text-xl font-bold mb-6 text-cb-yellow">Navegación</h4>
             <ul className="space-y-4">
               <li>
                 <Link href="/" className="group flex items-center text-cb-white/70 hover:text-cb-white transition-colors font-medium">
@@ -77,7 +74,7 @@ export function Footer() {
 
           {/* Contacto Directo */}
           <div className="col-span-1 md:col-span-4 lg:col-span-4">
-            <h4 className="font-arsenica text-xl font-bold mb-6 text-cb-white">Hablemos</h4>
+            <h4 className="font-arsenica text-xl font-bold mb-6 text-cb-yellow">Hablemos</h4>
             <ul className="space-y-5">
               <li>
                 <a 

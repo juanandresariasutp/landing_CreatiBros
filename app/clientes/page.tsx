@@ -82,7 +82,7 @@ export default function ClientesPage() {
   ];
 
   return (
-    <main className="bg-cb-white dark:bg-cb-dark pt-24 min-h-screen text-cb-dark dark:text-cb-white transition-colors duration-300">
+    <main className="bg-cb-white dark:bg-cb-dark min-h-screen text-cb-dark dark:text-cb-white transition-colors duration-300">
       
       {/* 1. Hero Section - Enfoque en Autoridad y Confianza */}
       <section className="relative overflow-hidden border-b border-cb-white/10 min-h-[65vh] lg:min-h-[72vh] flex items-center">
@@ -100,13 +100,13 @@ export default function ClientesPage() {
 
         <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-20 lg:py-32 text-center text-cb-white">
           <ScrollAnimator animation="fadeInUp" className="max-w-4xl mx-auto">
-          <p className="text-cb-lavender-light font-semibold tracking-[0.2em] uppercase text-sm mb-6 flex items-center justify-center gap-4">
-            <span className="w-12 h-px bg-cb-lavender-light"></span>
+          <p className="text-cb-yellow font-semibold tracking-[0.2em] uppercase text-sm mb-6 flex items-center justify-center gap-4">
+            <span className="w-12 h-px bg-cb-yellow"></span>
             Casos de Éxito
-            <span className="w-12 h-px bg-cb-lavender-light"></span>
+            <span className="w-12 h-px bg-cb-yellow"></span>
           </p>
           <h1 className="font-arsenica text-5xl md:text-7xl font-bold leading-tight mb-8">
-            Marcas que confían en <br className="hidden md:block"/> nuestra <span className="text-cb-lavender-light italic">visión</span>
+            Marcas que confían en <br className="hidden md:block"/> nuestra <span className="text-cb-yellow italic">visión</span>
           </h1>
           <p className="text-xl text-cb-white/90 leading-relaxed max-w-2xl mx-auto mb-10">
             Hemos tenido el privilegio de impulsar marcas locales creando fotografías y videos profesionales que no solo se ven increíbles, sino que <strong>venden y conectan</strong>.

@@ -13,7 +13,7 @@ export function About() {
           <ScrollAnimator animation="fadeInLeft" className="w-full lg:w-1/2">
             <div className="relative aspect-[4/5] max-w-md mx-auto">
               {/* Elementos decorativos */}
-              <div className="absolute -inset-4 bg-cb-lavender-light/40 dark:bg-cb-lavender-light/20 rounded-3xl -rotate-6 transform origin-bottom-left transition-transform hover:rotate-0 duration-500"></div>
+              <div className="absolute -inset-4 bg-cb-yellow/70 dark:bg-cb-yellow/35 rounded-3xl -rotate-6 transform origin-bottom-left transition-transform hover:rotate-0 duration-500"></div>
               <div className="absolute inset-0 overflow-hidden rounded-2xl bg-cb-lavender-light">
                 <Image
                   src={buildImageUrl("", "foto-nosotros-2026.jpg")}
@@ -71,7 +71,7 @@ export function About() {
                 </div>
               </ScrollAnimator>
               <ScrollAnimator animation="fadeInRight" delay={300}>
-                <div className="border-l-2 border-cb-lavender-med pl-4">
+                <div className="border-l-4 border-cb-yellow pl-4">
                   <h4 className="font-arsenica text-xl font-bold text-cb-dark dark:text-cb-white mb-2">Nuestro Compromiso</h4>
                   <p className="text-cb-dark/90 dark:text-cb-white/70">
                     Calidad excepcional, entrega a tiempo y una experiencia cercana y humana.
@@ -84,7 +84,7 @@ export function About() {
             <ScrollAnimator animation="fadeInUp" delay={380} className="mt-10">
               <Link 
                 href="/nosotros" 
-                className="inline-flex items-center gap-2 px-8 py-4 bg-cb-navy hover:bg-cb-purple text-cb-white dark:bg-cb-white dark:text-cb-dark dark:hover:bg-cb-purple dark:hover:text-cb-white rounded-full font-medium transition-colors duration-300 shadow-lg"
+                className="inline-flex items-center gap-2 px-8 py-4 bg-cb-yellow hover:bg-cb-purple text-cb-dark hover:text-cb-white rounded-full font-semibold transition-colors duration-300 shadow-lg"
               >
                 Conoce más de nosotros
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">

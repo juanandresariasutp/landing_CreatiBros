@@ -3,13 +3,29 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #343341;
+  --background: #f5f0e8;
+  --foreground: #0d0d0d;
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
+}
+
+.font-arsenica {
+  font-family: var(--font-poppins), sans-serif;
+}
+
+::selection {
+  color: #0d0d0d;
+  background: #ffde00;
+}
+
+.brand-logo {
+  display: block;
+  background-color: currentColor;
+  -webkit-mask: url("/logo-nuevo-creatibros.svg") center / contain no-repeat;
+  mask: url("/logo-nuevo-creatibros.svg") center / contain no-repeat;
 }
 
 /* Page Transition */

@@ -14,7 +14,7 @@ export default function NosotrosPage() {
   const nosotrosHeroBg = buildImageUrl("", "hero-nosotros.jpg");
 
   return (
-    <main className="min-h-screen pt-24 pb-0 bg-cb-white dark:bg-cb-dark text-cb-dark dark:text-cb-white transition-colors duration-300">
+    <main className="min-h-screen pb-0 bg-cb-white dark:bg-cb-dark text-cb-dark dark:text-cb-white transition-colors duration-300">
       {/* Hero Section */}
       <section className="relative overflow-hidden border-b border-cb-white/10 min-h-[65vh] lg:min-h-[72vh] flex items-center">
         <div className="absolute inset-0 z-0">
@@ -31,14 +31,14 @@ export default function NosotrosPage() {
 
         <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-20 lg:py-28 text-center text-cb-white">
           <ScrollAnimator animation="fadeInUp" className="max-w-4xl mx-auto">
-          <p className="text-cb-lavender-light font-semibold tracking-[0.2em] uppercase text-sm mb-6 flex items-center justify-center gap-4">
-            <span className="w-12 h-px bg-cb-lavender-light"></span>
+          <p className="text-cb-yellow font-semibold tracking-[0.2em] uppercase text-sm mb-6 flex items-center justify-center gap-4">
+            <span className="w-12 h-px bg-cb-yellow"></span>
             Nuestra Historia
-            <span className="w-12 h-px bg-cb-lavender-light"></span>
+            <span className="w-12 h-px bg-cb-yellow"></span>
           </p>
           <h1 className="font-arsenica text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-8">
             Más que capturar imágenes, <br className="hidden md:block" />
-            <span className="text-cb-lavender-light italic">construimos legados.</span>
+            <span className="text-cb-yellow italic">construimos legados.</span>
           </h1>
           <p className="text-xl md:text-2xl text-cb-white/90 leading-relaxed max-w-2xl mx-auto">
             Fundamos Creatibros con la visión de fusionar el arte audiovisual con el mundo digital y los grandes momentos.

@@ -9,7 +9,7 @@ const services = [
     title: "Fotografía de Eventos",
     description: "Bodas, quince años, cumpleaños y celebraciones. Inmortalizamos los momentos más memorables de tu vida con un enfoque documental y artístico.",
     icon: Camera,
-    color: "bg-cb-lavender-light/50",
+    color: "bg-cb-yellow/20",
     iconColor: "text-cb-purple",
     href: "/portafolio",
   },
@@ -18,7 +18,7 @@ const services = [
     title: "Producción Audiovisual",
     description: "Videos corporativos, reels para redes sociales y cobertura de eventos en formato cine. Llevamos tus ideas a la pantalla con calidad profesional.",
     icon: Video,
-    color: "bg-cb-lavender-light/30",
+    color: "bg-cb-purple/10",
     iconColor: "text-cb-dark",
     href: "/audiovisual",
   },
@@ -27,7 +27,7 @@ const services = [
     title: "Servicios para Empresas",
     description: "Imágenes de alto impacto, gastronomía, producto, arquitectura y contenido mensual optimizado para destacar tu marca y vender más.",
     icon: Building,
-    color: "bg-cb-white",
+    color: "bg-cb-yellow/10",
     iconColor: "text-cb-purple",
     href: "/clientes",
   },
@@ -59,11 +59,11 @@ export function Services() {
               <div
                 className={cn(
                   "p-8 rounded-2xl transition-all duration-300 hover:-translate-y-2 border border-cb-lavender-light/30 dark:border-cb-white/10 dark:bg-cb-dark h-full",
-                  service.color.replace('bg-cb-white', '').replace('bg-cb-lavender-light/', 'dark:bg-cb-lavender-light/10 bg-cb-lavender-light/')
+                  service.color
                 )}
               >
-                <div className="w-14 h-14 bg-cb-white dark:bg-cb-white/5 rounded-xl flex items-center justify-center shadow-sm mb-6">
-                  <service.icon className={cn("w-7 h-7", service.iconColor === "text-cb-dark" ? "text-cb-dark dark:text-cb-white" : service.iconColor)} />
+                <div className="w-14 h-14 bg-cb-yellow rounded-xl flex items-center justify-center shadow-sm mb-6">
+                  <service.icon className="w-7 h-7 text-cb-dark" />
                 </div>
                 <h3 className="font-arsenica text-2xl font-bold text-cb-dark dark:text-cb-white mb-4">
                   {service.title}
