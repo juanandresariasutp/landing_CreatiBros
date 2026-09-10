@@ -3,11 +3,15 @@ import Link from "next/link";
 import { TrendingUp, Users, Target } from "lucide-react";
 import { buildImageUrl } from "@/lib/cloudinary";
 import { ScrollAnimator } from "@/components/ScrollAnimator";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata = {
-  title: "Nuestros Clientes | Creatibros",
-  description: "Descubre las marcas que han confiado en Creatibros para potenciar su presencia con fotografía y video profesional.",
-};
+export const metadata = createPageMetadata({
+  title: "Contenido para marcas y manejo de redes en Pereira",
+  description:
+    "Ayudamos a marcas del Eje Cafetero con fotografía comercial, videos profesionales, contenido digital y manejo estratégico de redes sociales.",
+  path: "/clientes",
+  keywords: ["manejo de redes sociales Pereira", "contenido para marcas", "fotografía comercial Pereira", "agencia creativa Pereira"],
+});
 
 const clients = [
   {

@@ -4,11 +4,15 @@ import Image from "next/image";
 import { PlayCircle, Video, TrendingUp, MonitorSmartphone } from "lucide-react";
 import { buildImageUrl, buildVideoUrl } from "@/lib/cloudinary";
 import { ScrollAnimator } from "@/components/ScrollAnimator";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata = {
-  title: "Producción Audiovisual | Creatibros",
-  description: "Da vida a tus ideas con nuestra producción de video profesional. Especialistas en videos corporativos, formato corto y comerciales.",
-};
+export const metadata = createPageMetadata({
+  title: "Producción y edición de videos en Pereira",
+  description:
+    "Creamos videos profesionales, reels, contenido para redes y producciones audiovisuales en Pereira, el Eje Cafetero y el Valle del Cauca.",
+  path: "/audiovisual",
+  keywords: ["producción audiovisual Pereira", "edición de videos Pereira", "videos profesionales", "creación de reels", "videos para redes sociales"],
+});
 
 const reasons = [
   {

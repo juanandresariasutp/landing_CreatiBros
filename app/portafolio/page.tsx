@@ -5,11 +5,15 @@ import { portfolioCategories } from "@/lib/portfolio-data";
 import { buildImageUrl } from "@/lib/cloudinary";
 import { getCoverImageFromFolder } from "@/lib/cloudinary-actions";
 import { ScrollAnimator } from "@/components/ScrollAnimator";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata = {
-  title: "Portafolio | Creatibros",
-  description: "Explora nuestros trabajos en fotografía de bodas, quince años, retrato, gastronomía y video corporativo.",
-};
+export const metadata = createPageMetadata({
+  title: "Portafolio de fotografía y video en Pereira",
+  description:
+    "Explora nuestro portafolio de bodas, quince años, cumpleaños, primeras comuniones, retratos, marcas y producciones audiovisuales en el Eje Cafetero.",
+  path: "/portafolio",
+  keywords: ["portafolio fotógrafos Pereira", "fotografía de bodas Pereira", "fotografía de quince años Pereira", "fotografía de eventos Eje Cafetero"],
+});
 
 export const revalidate = 300;
 

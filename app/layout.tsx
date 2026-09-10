@@ -4,6 +4,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { ThemeProvider } from "@/components/theme-provider";
+import { siteConfig } from "@/lib/seo";
 import "./globals.css";
 
 const poppins = Poppins({
@@ -13,20 +14,47 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Creatibros - Agencia Creativa | Fotografía & Video",
-  description: "Creatibros es una agencia creativa especializada en fotografía y producción audiovisual para eventos, empresas y emprendedores. Inmortalizamos los momentos que importan.",
-  keywords: ["fotografía", "video", "agencia creativa", "bodas", "eventos", "producción audiovisual"],
+  metadataBase: new URL(siteConfig.url),
+  title: {
+    default: "Fotógrafos en Pereira y producción de video | CreatiBros",
+    template: "%s | CreatiBros Agencia Creativa",
+  },
+  description: siteConfig.description,
+  applicationName: siteConfig.name,
+  authors: [{ name: siteConfig.name, url: siteConfig.url }],
+  creator: siteConfig.name,
+  publisher: siteConfig.name,
+  category: "Fotografía y producción audiovisual",
+  keywords: [
+    "fotógrafos en Pereira",
+    "fotografía de eventos Pereira",
+    "fotografía de bodas",
+    "fotografía de quince años",
+    "producción audiovisual Pereira",
+    "edición de videos",
+    "videos profesionales",
+    "manejo de redes sociales",
+    "agencia creativa Eje Cafetero",
+  ],
+  alternates: {
+    canonical: "/",
+  },
+  icons: {
+    icon: [{ url: "/icon.png", type: "image/png", sizes: "512x512" }],
+    apple: [{ url: "/apple-icon.png", type: "image/png", sizes: "180x180" }],
+    shortcut: ["/favicon.ico"],
+  },
   openGraph: {
-    title: "Creatibros - Agencia Creativa",
-    description: "Especialistas en fotografía y producción audiovisual para eventos, marcas y empresas.",
-    url: "https://creatibros.vercel.app",
-    siteName: "Creatibros",
+    title: "Fotógrafos en Pereira y producción de video | CreatiBros",
+    description: siteConfig.description,
+    url: "/",
+    siteName: siteConfig.name,
     images: [
       {
-        url: "https://placehold.co/1200x630/e2e8f0/8684FF?text=Creatibros+OG",
+        url: siteConfig.socialImage,
         width: 1200,
         height: 630,
-        alt: "Creatibros Preview Image",
+        alt: "CreatiBros Agencia Creativa - Fotografía y video en Pereira",
       },
     ],
     locale: "es_CO",
@@ -34,9 +62,78 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Creatibros - Agencia Creativa",
-    description: "Inmortalizamos tus mejores momentos con fotografía y video profesional.",
-    images: ["https://placehold.co/1200x630/e2e8f0/8684FF?text=Creatibros+X"],
+    title: "Fotógrafos en Pereira y producción de video | CreatiBros",
+    description: siteConfig.description,
+    images: [siteConfig.socialImage],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+};
+
+const organizationStructuredData = {
+  "@context": "https://schema.org",
+  "@type": ["LocalBusiness", "ProfessionalService"],
+  "@id": `${siteConfig.url}/#organization`,
+  name: siteConfig.name,
+  alternateName: siteConfig.shortName,
+  url: siteConfig.url,
+  logo: `${siteConfig.url}/icon.png`,
+  image: `${siteConfig.url}${siteConfig.socialImage}`,
+  description: siteConfig.description,
+  email: siteConfig.email,
+  telephone: siteConfig.phone,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Pereira",
+    addressRegion: "Risaralda",
+    addressCountry: "CO",
+  },
+  areaServed: [
+    "Pereira",
+    "Risaralda",
+    "Caldas",
+    "Quindío",
+    "Eje Cafetero",
+    "Valle del Cauca",
+  ],
+  sameAs: [siteConfig.instagram, siteConfig.youtube],
+  knowsAbout: [
+    "Fotografía de eventos",
+    "Fotografía de bodas",
+    "Fotografía de quince años",
+    "Producción de videos profesionales",
+    "Edición de video",
+    "Manejo de redes sociales",
+  ],
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: siteConfig.phone,
+    email: siteConfig.email,
+    contactType: "customer service",
+    availableLanguage: "Spanish",
+    areaServed: "CO",
+  },
+};
+
+const websiteStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${siteConfig.url}/#website`,
+  url: siteConfig.url,
+  name: siteConfig.name,
+  alternateName: siteConfig.shortName,
+  inLanguage: "es-CO",
+  publisher: {
+    "@id": `${siteConfig.url}/#organization`,
   },
 };
 
@@ -50,6 +147,14 @@ export default function RootLayout({
       <body
         className={`${poppins.variable} font-sans antialiased text-cb-dark bg-cb-white dark:bg-cb-dark dark:text-cb-white transition-colors duration-300 relative overflow-x-hidden min-h-screen flex flex-col`}
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationStructuredData) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteStructuredData) }}
+        />
         {/* Global Aurora Background */}
         <div className="fixed inset-0 z-0 overflow-hidden pointer-events-none">
           {/* Dark Mode Aurora */}

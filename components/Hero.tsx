@@ -34,7 +34,7 @@ export function Hero() {
                 <div className="flex items-center gap-3 sm:gap-4">
                   <span className="h-px w-7 bg-cb-yellow sm:w-10" />
                   <span className="text-xs font-semibold uppercase tracking-[0.18em] text-cb-yellow sm:text-sm sm:tracking-[0.22em]">
-                    Agencia creativa colombiana
+                    Agencia creativa en Pereira
                   </span>
                 </div>
                 <span className="brand-logo h-[62px] w-[82px] shrink-0 text-cb-yellow drop-shadow-[0_10px_18px_rgba(0,0,0,0.35)] sm:h-[72px] sm:w-24 lg:hidden" aria-label="CreatiBros" />

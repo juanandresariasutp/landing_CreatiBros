@@ -1,14 +1,17 @@
-import { MetadataRoute } from 'next';
+import type { MetadataRoute } from "next";
+import { portfolioCategories } from "@/lib/portfolio-data";
+import { siteConfig } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://creatibros.vercel.app";
+  const staticRoutes = ["", "/portafolio", "/audiovisual", "/nosotros", "/clientes"];
+  const portfolioRoutes = portfolioCategories.map(
+    (category) => `/portafolio/${category.slug}`,
+  );
 
-  return [
-    {
-      url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 1,
-    }
-  ];
+  return [...staticRoutes, ...portfolioRoutes].map((route) => ({
+    url: `${siteConfig.url}${route}`,
+    lastModified: new Date(),
+    changeFrequency: route.startsWith("/portafolio") ? "weekly" : "monthly",
+    priority: route === "" ? 1 : route === "/portafolio" ? 0.9 : 0.8,
+  }));
 }

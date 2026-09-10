@@ -9,16 +9,23 @@ import { buildImageUrl } from "@/lib/cloudinary";
 import { getCoverImageFromFolder, getImagesFromFolder } from "@/lib/cloudinary-actions";
 import { AgeGate } from "@/components/AgeGate";
 import { ScrollAnimator } from "@/components/ScrollAnimator";
+import { createPageMetadata } from "@/lib/seo";
 
 export const revalidate = 300;
 
 export function generateMetadata({ params }: { params: { slug: string } }) {
   const category = portfolioCategories.find((c) => c.slug === params.slug);
   if (!category) return { title: "No encontrado" };
-  return {
-    title: `${category.title} | Portafolio Creatibros`,
-    description: category.description,
-  };
+  return createPageMetadata({
+    title: `Fotografía de ${category.title} en Pereira`,
+    description: `${category.description} Servicio profesional en Pereira, el Eje Cafetero y el Valle del Cauca. Conoce nuestro trabajo y cotiza tu proyecto.`,
+    path: `/portafolio/${category.slug}`,
+    keywords: [
+      `fotografía de ${category.title.toLocaleLowerCase("es-CO")} Pereira`,
+      `${category.title.toLocaleLowerCase("es-CO")} Eje Cafetero`,
+      "fotógrafos profesionales Pereira",
+    ],
+  });
 }
 
 export function generateStaticParams() {
@@ -45,7 +52,7 @@ export default async function PortfolioCategoryPage({ params }: { params: { slug
           id: index + 1,
           folder: category.slug,
           filename: `${img.publicId.split("/").pop()}.${img.format}`,
-          alt: "Fotografia de galeria",
+          alt: `Fotografía profesional de ${category.title} en Pereira - imagen ${index + 1}`,
           url: img.url,
         }))
       : [];

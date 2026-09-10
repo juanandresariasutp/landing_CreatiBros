@@ -122,7 +122,7 @@ ${formData.mensaje}`;
                     </div>
                     <div>
                       <p className="text-sm font-medium text-cb-dark/60 dark:text-cb-white/60">Ubicación</p>
-                      <p className="font-medium text-cb-dark dark:text-cb-white">Colombia / Disponible para viajes</p>
+                      <p className="font-medium text-cb-dark dark:text-cb-white">Pereira / Cobertura en el Eje Cafetero y Valle del Cauca</p>
                     </div>
                   </div>
                 </ScrollAnimator>

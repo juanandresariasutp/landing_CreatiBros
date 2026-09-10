@@ -4,11 +4,15 @@ import { Values } from "@/components/Values";
 import { Camera, Mountain } from "lucide-react";
 import { buildImageUrl } from "@/lib/cloudinary";
 import { ScrollAnimator } from "@/components/ScrollAnimator";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata = {
-  title: "Quiénes Somos | Creatibros",
-  description: "Conoce a nuestro equipo: Juan Andrés Arias y Andrés Camilo Trochez. Apasionados por la fotografía, el video y el crecimiento de marcas en el Eje Cafetero.",
-};
+export const metadata = createPageMetadata({
+  title: "Agencia creativa en Pereira: conoce a CreatiBros",
+  description:
+    "Conoce al equipo de CreatiBros, agencia creativa de Pereira especializada en fotografía, producción audiovisual y estrategias digitales con propósito.",
+  path: "/nosotros",
+  keywords: ["agencia creativa Pereira", "fotógrafos Eje Cafetero", "productora audiovisual Pereira", "CreatiBros"],
+});
 
 export default function NosotrosPage() {
   const nosotrosHeroBg = buildImageUrl("", "hero-nosotros.jpg");

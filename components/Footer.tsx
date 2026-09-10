@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Instagram, ArrowUpRight, Mail, Phone } from "lucide-react";
+import { Instagram, Youtube, ArrowUpRight, Mail, Phone } from "lucide-react";
 
 export function Footer() {
   return (
@@ -31,6 +31,15 @@ export function Footer() {
                 aria-label="Instagram de CreatiBros"
               >
                 <Instagram className="w-5 h-5 text-cb-yellow group-hover:text-cb-dark" />
+              </a>
+              <a
+                href="https://www.youtube.com/@CreatiBros-c9h"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-12 h-12 rounded-full border border-cb-yellow/50 flex items-center justify-center hover:bg-cb-yellow hover:border-cb-yellow hover:-translate-y-1 transition-all duration-300 group"
+                aria-label="YouTube de CreatiBros"
+              >
+                <Youtube className="w-5 h-5 text-cb-yellow group-hover:text-cb-dark" />
               </a>
             </div>
           </div>
