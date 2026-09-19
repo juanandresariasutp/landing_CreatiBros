@@ -116,7 +116,7 @@ export default function NosotrosPage() {
           <div className="w-24 h-1 bg-cb-purple mx-auto rounded-full"></div>
         </ScrollAnimator>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-6 items-start">
+        <div className="grid items-start gap-8 md:grid-cols-3">
           {/* Juan Andrés Arias */}
           <ScrollAnimator animation="fadeInLeft" delay={80}><div className="group flex flex-col items-center text-center">
             <div className="relative w-40 h-40 lg:w-44 lg:h-44 mb-5 rounded-full overflow-hidden shadow-xl border-4 border-cb-white dark:border-cb-dark transition-transform duration-500 group-hover:scale-105">
@@ -174,20 +174,6 @@ export default function NosotrosPage() {
             </p>
           </div></ScrollAnimator>
 
-          {/* Juan José Torres */}
-          <ScrollAnimator animation="fadeInRight" delay={290}><div className="group flex flex-col items-center text-center">
-            <div className="relative w-40 h-40 lg:w-44 lg:h-44 mb-5 rounded-full overflow-hidden shadow-xl border-4 border-cb-white dark:border-cb-dark bg-gradient-to-br from-cb-purple to-cb-navy flex items-center justify-center transition-transform duration-500 group-hover:scale-105">
-              <span className="font-arsenica text-5xl font-bold text-cb-yellow" aria-hidden="true">JJ</span>
-              <span className="sr-only">Fotografía pendiente de Juan José Torres</span>
-            </div>
-            <h3 className="font-arsenica text-xl lg:text-2xl font-bold mb-2">Juan José Torres</h3>
-            <p className="text-cb-purple dark:text-cb-yellow font-medium mb-3 uppercase tracking-wider text-xs">
-              Equipo Creativo
-            </p>
-            <p className="text-cb-dark/75 dark:text-cb-white/75 leading-relaxed max-w-sm text-sm">
-              Forma parte del equipo CreatiBros, aportando ideas, compromiso y una mirada colaborativa al desarrollo de proyectos y experiencias para nuestros clientes.
-            </p>
-          </div></ScrollAnimator>
         </div>
       </section>
 
