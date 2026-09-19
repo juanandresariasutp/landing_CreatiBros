@@ -16,7 +16,7 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "CreatiBros Agencia Creativa | Fotografía y video en Pereira",
+    default: "CreatiBros Agencia",
     template: "%s | CreatiBros Agencia Creativa",
   },
   description: siteConfig.description,
