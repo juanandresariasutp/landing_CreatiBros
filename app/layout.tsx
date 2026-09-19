@@ -16,7 +16,7 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Fotógrafos en Pereira y producción de video | CreatiBros",
+    default: "CreatiBros Agencia Creativa | Fotografía y video en Pereira",
     template: "%s | CreatiBros Agencia Creativa",
   },
   description: siteConfig.description,
@@ -35,6 +35,8 @@ export const metadata: Metadata = {
     "videos profesionales",
     "manejo de redes sociales",
     "agencia creativa Eje Cafetero",
+    "CreatiBros agencia",
+    "CreatiBros Agencia Creativa",
   ],
   alternates: {
     canonical: "/",
@@ -45,7 +47,7 @@ export const metadata: Metadata = {
     shortcut: ["/favicon.ico"],
   },
   openGraph: {
-    title: "Fotógrafos en Pereira y producción de video | CreatiBros",
+    title: "CreatiBros Agencia Creativa | Fotografía y video en Pereira",
     description: siteConfig.description,
     url: "/",
     siteName: siteConfig.name,
@@ -62,7 +64,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fotógrafos en Pereira y producción de video | CreatiBros",
+    title: "CreatiBros Agencia Creativa | Fotografía y video en Pereira",
     description: siteConfig.description,
     images: [siteConfig.socialImage],
   },
@@ -84,9 +86,9 @@ const organizationStructuredData = {
   "@type": ["LocalBusiness", "ProfessionalService"],
   "@id": `${siteConfig.url}/#organization`,
   name: siteConfig.name,
-  alternateName: siteConfig.shortName,
+  alternateName: [siteConfig.shortName, "Creatibros Agencia"],
   url: siteConfig.url,
-  logo: `${siteConfig.url}/icon.png`,
+  logo: `${siteConfig.url}/logo-nuevo-creatibros.svg`,
   image: `${siteConfig.url}${siteConfig.socialImage}`,
   description: siteConfig.description,
   email: siteConfig.email,
@@ -129,8 +131,8 @@ const websiteStructuredData = {
   "@type": "WebSite",
   "@id": `${siteConfig.url}/#website`,
   url: siteConfig.url,
-  name: siteConfig.name,
-  alternateName: siteConfig.shortName,
+  name: siteConfig.shortName,
+  alternateName: [siteConfig.name, "Creatibros Agencia"],
   inLanguage: "es-CO",
   publisher: {
     "@id": `${siteConfig.url}/#organization`,
