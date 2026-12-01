@@ -128,7 +128,11 @@ const newClients = [
 ];
 
 export default async function ClientesPage() {
-  const clientPhotos = await getImagesFromFolder("clientes/tarjetas", "asset_folder");
+  const [nestedPhotos, rootPhotos] = await Promise.all([
+    getImagesFromFolder("clientes/tarjetas", "asset_folder"),
+    getImagesFromFolder("tarjetas", "asset_folder"),
+  ]);
+  const clientPhotos = [...nestedPhotos, ...rootPhotos];
   const clients: Client[] = [
     ...existingClients,
     ...newClients.map(({ photoId, ...client }) => ({
