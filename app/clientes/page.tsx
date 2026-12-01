@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { TrendingUp, Users, Target } from "lucide-react";
 import { buildImageUrl } from "@/lib/cloudinary";
+import { getImagesFromFolder } from "@/lib/cloudinary-actions";
 import { ScrollAnimator } from "@/components/ScrollAnimator";
 import { createPageMetadata } from "@/lib/seo";
 
@@ -13,7 +14,18 @@ export const metadata = createPageMetadata({
   keywords: ["manejo de redes sociales Pereira", "contenido para marcas", "fotografía comercial Pereira", "agencia creativa Pereira"],
 });
 
-const clients = [
+export const revalidate = 300;
+
+type Client = {
+  name: string;
+  type: string;
+  category: string;
+  description: string;
+  image?: string;
+  instagram?: string;
+};
+
+const existingClients: Client[] = [
   {
     name: "@faroles.plaza",
     type: "Mall de Comidas",
@@ -72,7 +84,51 @@ const clients = [
   },
 ];
 
-export default function ClientesPage() {
+const newClients = [
+  {
+    name: "Danimy",
+    type: "Micropigmentación natural",
+    category: "Belleza y bienestar",
+    description: "Especialista en micropigmentación de cejas y labios en Pereira, con un enfoque en acabados naturales.",
+    instagram: "soydanimy",
+    photoId: "danimy",
+  },
+  {
+    name: "Ascensus",
+    type: "Preparación para el ICFES",
+    category: "Educación",
+    description: "PreICFES intensivo y grupos de estudio para estudiantes que se preparan para la prueba Saber 11.",
+    instagram: "preicfes_ascensus",
+    photoId: "ascensus",
+  },
+  {
+    name: "Servimotos Auteco",
+    type: "Motocicletas y repuestos",
+    category: "Motocicletas",
+    description: "Venta de motocicletas y repuestos en Pereira.",
+    instagram: "servimotosautecopereira",
+    photoId: "servimotos-auteco",
+  },
+  {
+    name: "Domicilios Express",
+    type: "App de domicilios",
+    category: "Domicilios",
+    description: "App para hacer pedidos a restaurantes y tiendas en Santa Rosa de Cabal.",
+    instagram: "domiciliosexpress.src",
+    photoId: "domicilios-express",
+  },
+];
+
+export default async function ClientesPage() {
+  const clientPhotos = await getImagesFromFolder("clientes/tarjetas", "asset_folder");
+  const clients: Client[] = [
+    ...existingClients,
+    ...newClients.map(({ photoId, ...client }) => ({
+      ...client,
+      image: clientPhotos.find((photo) => photo.publicId.split("/").pop() === photoId)?.url,
+    })),
+  ];
+
   const clientesHeroBg = buildImageUrl("", "hero-clientes.jpg");
   const clientesCtaBgCandidates = [
     buildImageUrl("", "cta-clientes.jpg"),
@@ -129,20 +185,29 @@ export default function ClientesPage() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {clients.map((client, idx) => (
             <ScrollAnimator
-              key={idx}
+              key={client.name}
               animation={idx % 2 === 0 ? "fadeInLeft" : "fadeInRight"}
               delay={idx * 70 + 60}
             >
             <div className="group flex flex-col rounded-2xl overflow-hidden bg-white dark:bg-cb-navy/30 border border-cb-dark/5 dark:border-white/10 hover:border-cb-purple/50 dark:hover:border-cb-purple/50 shadow-md hover:shadow-xl transition-all duration-300">
               {/* Imagen */}
               <div className="relative aspect-video overflow-hidden bg-cb-dark">
-                <Image
-                  src={client.image}
-                  alt={client.name}
-                  fill
-                  className="object-cover transition-transform duration-500 group-hover:scale-110"
-                />
-                <div className="absolute inset-0 bg-cb-dark/20 group-hover:bg-cb-dark/10 transition-colors duration-300"></div>
+                {client.image ? (
+                  <>
+                    <Image
+                      src={client.image}
+                      alt={client.name}
+                      fill
+                      sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                      className="object-cover transition-transform duration-500 group-hover:scale-110"
+                    />
+                    <div className="absolute inset-0 bg-cb-dark/20 group-hover:bg-cb-dark/10 transition-colors duration-300"></div>
+                  </>
+                ) : (
+                  <div aria-hidden="true" className="grid h-full place-items-center bg-cb-navy p-5 text-center text-xl font-bold text-cb-yellow">
+                    {client.name}
+                  </div>
+                )}
               </div>
 
               {/* Contenido */}
@@ -163,10 +228,21 @@ export default function ClientesPage() {
                 </p>
 
                 {/* Badge de categoría */}
-                <div className="flex items-center justify-between">
+                <div className="flex flex-wrap items-center gap-3">
                   <span className="inline-block text-xs font-semibold px-3 py-1.5 rounded-full bg-cb-purple/15 text-cb-purple dark:bg-cb-purple/20 dark:text-cb-lavender-light">
                     {client.category}
                   </span>
+                  {client.instagram && (
+                    <a
+                      href={`https://www.instagram.com/${client.instagram}/`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Instagram de ${client.name} (abre en otra pestaña)`}
+                      className="text-sm font-semibold text-cb-purple underline-offset-4 hover:underline focus-visible:underline dark:text-cb-yellow"
+                    >
+                      Ver Instagram
+                    </a>
+                  )}
                 </div>
               </div>
             </div>

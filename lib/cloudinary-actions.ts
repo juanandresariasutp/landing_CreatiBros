@@ -42,9 +42,13 @@ function getErrorMessage(error: unknown): string {
   return maybeError?.error?.message ?? maybeError?.message ?? "Error desconocido";
 }
 
-export async function getImagesFromFolder(folderName: string): Promise<CloudinaryFolderImage[]> {
+export async function getImagesFromFolder(
+  folderName: string,
+  folderField: "folder" | "asset_folder" = "folder",
+): Promise<CloudinaryFolderImage[]> {
   const now = Date.now();
-  const cached = imagesCache.get(folderName);
+  const cacheKey = `${folderField}:${folderName}`;
+  const cached = imagesCache.get(cacheKey);
 
   if (cached && cached.expiresAt > now) {
     return cached.data;
@@ -52,13 +56,13 @@ export async function getImagesFromFolder(folderName: string): Promise<Cloudinar
 
   try {
     const { resources } = await cloudinary.search
-      .expression(`folder="${folderName}"`)
+      .expression(`${folderField}="${folderName}"`)
       .sort_by("created_at", "desc")
       .max_results(50)
       .execute();
 
     const data = resources.map(mapCloudinaryResource);
-    imagesCache.set(folderName, { expiresAt: now + CACHE_TTL_MS, data });
+    imagesCache.set(cacheKey, { expiresAt: now + CACHE_TTL_MS, data });
     return data;
   } catch (error) {
     const message = getErrorMessage(error);
