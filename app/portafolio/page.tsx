@@ -10,7 +10,7 @@ import { createPageMetadata } from "@/lib/seo";
 export const metadata = createPageMetadata({
   title: "Portafolio de fotografía y video en Pereira",
   description:
-    "Explora nuestro portafolio de bodas, quince años, cumpleaños, primeras comuniones, retratos, marcas y producciones audiovisuales en el Eje Cafetero.",
+    "Explora nuestro portafolio de bodas, quince años, cumpleaños, primeras comuniones, grados, retratos, marcas y producciones audiovisuales en el Eje Cafetero.",
   path: "/portafolio",
   keywords: ["portafolio fotógrafos Pereira", "fotografía de bodas Pereira", "fotografía de quince años Pereira", "fotografía de eventos Eje Cafetero"],
 });
@@ -84,7 +84,7 @@ export default async function PortafolioPage() {
           </p>
         </ScrollAnimator>
 
-        <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-5 lg:gap-5">
+        <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:gap-5 xl:grid-cols-6">
             {eventos.map((categoria, index) => (
               <ScrollAnimator key={categoria.id} animation="fadeInUp" delay={index * 70 + 60}>
               <Link 

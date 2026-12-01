@@ -6,7 +6,7 @@ export interface PortfolioCategory {
   title: string;
   description: string;
   group: "Eventos" | "Servicios Profesionales";
-  coverImage: string;
+  coverImage?: string;
   images: PortfolioImage[];
 }
 
@@ -78,6 +78,14 @@ export const portfolioCategories: PortfolioCategory[] = [
       { id: 2, folder: "comuniones", filename: "comunion2.jpg", alt: "Detalles del evento" },
       { id: 3, folder: "comuniones", filename: "comunion3.jpg", alt: "Recepción familiar" },
     ]
+  },
+  {
+    id: "10",
+    slug: "grados",
+    title: "Grados",
+    description: "Fotografiamos tu ceremonia de graduación y celebramos contigo el esfuerzo detrás de ese logro, desde la entrega del diploma hasta los retratos con tu familia y amigos.",
+    group: "Eventos",
+    images: [],
   },
   {
     id: "4",
