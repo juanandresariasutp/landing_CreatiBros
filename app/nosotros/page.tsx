@@ -121,7 +121,7 @@ export default function NosotrosPage() {
           <ScrollAnimator animation="fadeInLeft" delay={80}><div className="group flex flex-col items-center text-center">
             <div className="relative w-40 h-40 lg:w-44 lg:h-44 mb-5 rounded-full overflow-hidden shadow-xl border-4 border-cb-white dark:border-cb-dark transition-transform duration-500 group-hover:scale-105">
               <Image 
-                src={buildImageUrl("", "juan.jpg")}
+                src={buildImageUrl("", "juan.jpg", 1796142273)}
                 alt="Juan Andrés Arias"
                 fill
                 className="object-cover"
