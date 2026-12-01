@@ -76,7 +76,7 @@ const existingClients: Client[] = [
   },
   {
     name: "Bran Medina Tattoo",
-    instagram: "bran.medinatattoo",
+    instagram: "bran.arttattoo_",
     type: "Tattoos Store",
     category: "Tatuajes y Arte",
     description: "Arte tatuado. Cada diseño es una historia que merece ser retratada perfectamente.",
