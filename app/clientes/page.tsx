@@ -23,9 +23,74 @@ type Client = {
   description: string;
   image?: string;
   instagram?: string;
+  photoId?: string;
 };
 
-const existingClients: Client[] = [
+const clientCards: Client[] = [
+  {
+    name: "Servimotos Auteco",
+    type: "Motocicletas y repuestos",
+    category: "Motocicletas",
+    description: "Venta de motocicletas y repuestos en Pereira.",
+    instagram: "servimotosautecopereira",
+    photoId: "servimotos-auteco",
+  },
+  {
+    name: "Domicilios Express",
+    type: "App de domicilios",
+    category: "Domicilios",
+    description: "App para hacer pedidos a restaurantes y tiendas en Santa Rosa de Cabal.",
+    instagram: "domiciliosexpress.src",
+    photoId: "domicilios-express",
+  },
+  {
+    name: "Danimy",
+    type: "Micropigmentación natural",
+    category: "Belleza y bienestar",
+    description: "Especialista en micropigmentación de cejas y labios en Pereira, con un enfoque en acabados naturales.",
+    instagram: "soydanimy",
+    photoId: "danimy",
+  },
+  {
+    name: "Dulcette Colombia",
+    instagram: "dulcettecolombia",
+    type: "Tortas y Postres",
+    category: "Gastronomía",
+    description: "Dulzura hecha arte. Cada postre merece ser fotografiado y compartido.",
+    image: buildImageUrl("", "dulcette.jpg"),
+  },
+  {
+    name: "Ascensus",
+    type: "Preparación para el ICFES",
+    category: "Educación",
+    description: "PreICFES intensivo y grupos de estudio para estudiantes que se preparan para la prueba Saber 11.",
+    instagram: "preicfes_ascensus",
+    photoId: "ascensus",
+  },
+  {
+    name: "Carrera Río Caña",
+    instagram: "carrera.riocana",
+    type: "Evento Deportivo",
+    category: "Deportes",
+    description: "La adrenalina y el espíritu competitivo capturados en cada fotograma.",
+    image: buildImageUrl("", "carrera.jpg"),
+  },
+  {
+    name: "Correcaminos Viajes",
+    instagram: "correcaminos.viajes",
+    type: "Agencia de Viajes",
+    category: "Viajes y Turismo",
+    description: "Destinos soñados hechos accesibles. Inspiramos viajes a través de imágenes.",
+    image: buildImageUrl("", "correcaminos.jpg"),
+  },
+  {
+    name: "Lucho Entrenador",
+    instagram: "lucho.entrenador",
+    type: "Personal Trainer",
+    category: "Deportes",
+    description: "Transformación y disciplina. El viaje del fitness merecía ser documentado.",
+    image: buildImageUrl("", "lucho.jpg"),
+  },
   {
     name: "Faroles Plaza",
     instagram: "faroles.plaza",
@@ -41,38 +106,6 @@ const existingClients: Client[] = [
     category: "Gastronomía",
     description: "Cocina auténtica con un toque especial. Cada plato es una obra maestra visual.",
     image: buildImageUrl("", "zabroxo.png"),
-  },
-  {
-    name: "Dulcette Colombia",
-    instagram: "dulcettecolombia",
-    type: "Tortas y Postres",
-    category: "Gastronomía",
-    description: "Dulzura hecha arte. Cada postre merece ser fotografiado y compartido.",
-    image: buildImageUrl("", "dulcette.jpg"),
-  },
-  {
-    name: "Carrera Riocana",
-    instagram: "carrera.riocana",
-    type: "Evento Deportivo",
-    category: "Deportes",
-    description: "La adrenalina y el espíritu competitivo capturados en cada fotograma.",
-    image: buildImageUrl("", "carrera.jpg"),
-  },
-  {
-    name: "Lucho Entrenador",
-    instagram: "lucho.entrenador",
-    type: "Personal Trainer",
-    category: "Deportes",
-    description: "Transformación y disciplina. El viaje del fitness merecía ser documentado.",
-    image: buildImageUrl("", "lucho.jpg"),
-  },
-  {
-    name: "Correcaminos Viajes",
-    instagram: "correcaminos.viajes",
-    type: "Agencia de Viajes",
-    category: "Viajes y Turismo",
-    description: "Destinos soñados hechos accesibles. Inspiramos viajes a través de imágenes.",
-    image: buildImageUrl("", "correcaminos.jpg"),
   },
   {
     name: "Bran Medina Tattoo",
@@ -92,54 +125,18 @@ const existingClients: Client[] = [
   },
 ];
 
-const newClients = [
-  {
-    name: "Danimy",
-    type: "Micropigmentación natural",
-    category: "Belleza y bienestar",
-    description: "Especialista en micropigmentación de cejas y labios en Pereira, con un enfoque en acabados naturales.",
-    instagram: "soydanimy",
-    photoId: "danimy",
-  },
-  {
-    name: "Ascensus",
-    type: "Preparación para el ICFES",
-    category: "Educación",
-    description: "PreICFES intensivo y grupos de estudio para estudiantes que se preparan para la prueba Saber 11.",
-    instagram: "preicfes_ascensus",
-    photoId: "ascensus",
-  },
-  {
-    name: "Servimotos Auteco",
-    type: "Motocicletas y repuestos",
-    category: "Motocicletas",
-    description: "Venta de motocicletas y repuestos en Pereira.",
-    instagram: "servimotosautecopereira",
-    photoId: "servimotos-auteco",
-  },
-  {
-    name: "Domicilios Express",
-    type: "App de domicilios",
-    category: "Domicilios",
-    description: "App para hacer pedidos a restaurantes y tiendas en Santa Rosa de Cabal.",
-    instagram: "domiciliosexpress.src",
-    photoId: "domicilios-express",
-  },
-];
-
 export default async function ClientesPage() {
   const [nestedPhotos, rootPhotos] = await Promise.all([
     getImagesFromFolder("clientes/tarjetas", "asset_folder"),
     getImagesFromFolder("tarjetas", "asset_folder"),
   ]);
   const clientPhotos = [...nestedPhotos, ...rootPhotos];
-  const clients: Client[] = [
-    ...existingClients,
-    ...newClients.map(({ photoId, ...client }) => ({
-      ...client,
-      image: clientPhotos.find((photo) => photo.publicId.split("/").pop() === photoId)?.url,
-    })),
-  ];
+  const clients = clientCards.map(({ photoId, ...client }) => ({
+    ...client,
+    image: photoId
+      ? clientPhotos.find((photo) => photo.publicId.split("/").pop() === photoId)?.url
+      : client.image,
+  }));
 
   const clientesHeroBg = buildImageUrl("", "hero-clientes.jpg");
   const clientesCtaBgCandidates = [
