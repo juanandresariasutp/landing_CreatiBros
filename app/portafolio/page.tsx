@@ -1,7 +1,6 @@
 import { Contact } from "@/components/Contact";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, ArrowUpRight, Play } from "lucide-react";
 import { portfolioCategories } from "@/lib/portfolio-data";
 import { buildImageUrl } from "@/lib/cloudinary";
 import { getCoverImageFromFolder } from "@/lib/cloudinary-actions";
@@ -17,8 +16,6 @@ export const metadata = createPageMetadata({
 });
 
 export const revalidate = 300;
-
-const birthdayInstagramUrl = "https://www.instagram.com/reel/Df8Kv2dOQiqYuYS_hzrCHhY_MVu4LoPJY0Z8cM0/?lqvp=Z2phYW9hbWR5MTd6";
 
 export default async function PortafolioPage() {
   const portfolioHeroBg = buildImageUrl("", "hero-portafolio2.jpg");
@@ -212,51 +209,6 @@ export default async function PortafolioPage() {
               </div>
             </div>
           </ScrollAnimator>
-        </div>
-      </section>
-
-      <section
-        aria-labelledby="video-cumpleanos-titulo"
-        className="bg-cb-white px-4 pb-12 dark:bg-cb-dark sm:px-6 lg:px-8 lg:pb-16"
-      >
-        <div className="mx-auto grid max-w-6xl items-center gap-8 rounded-3xl border border-cb-purple/15 bg-gradient-to-br from-cb-cream via-cb-white to-cb-purple/10 px-5 py-8 dark:border-cb-purple/30 dark:from-cb-navy/40 dark:via-cb-dark dark:to-cb-purple/15 sm:px-10 md:grid-cols-[0.85fr_1.15fr] lg:gap-12 lg:p-12">
-          <div className="md:col-start-2 md:row-start-1">
-            <h2
-              id="video-cumpleanos-titulo"
-              className="font-arsenica text-3xl font-bold leading-tight text-cb-dark dark:text-cb-white sm:text-4xl"
-            >
-              Dos años que merecen <span className="text-cb-purple dark:text-cb-yellow">volver a verse</span>
-            </h2>
-            <p className="mt-4 max-w-lg text-base leading-relaxed text-cb-dark/75 dark:text-cb-white/80">
-              Acompañamos a una familia a celebrar el segundo cumpleaños de su hijo. Este video vertical guarda un pedacito de ese día para revivirlo y compartirlo en familia.
-            </p>
-            <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
-              <Link
-                href="/portafolio/cumpleanos"
-                className="inline-flex items-center gap-2 rounded-full bg-cb-yellow px-4 py-3 text-sm font-semibold text-cb-dark transition-colors hover:bg-cb-navy hover:text-cb-white"
-              >
-                Ver galería de cumpleaños <ArrowRight aria-hidden="true" className="h-4 w-4" />
-              </Link>
-            </div>
-          </div>
-
-          <div className="relative mx-auto w-full max-w-64 pr-2 pb-2 md:col-start-1 md:row-start-1">
-            <div aria-hidden="true" className="absolute inset-0 left-2 top-2 rounded-[1.75rem] bg-cb-yellow" />
-            <a
-              href={birthdayInstagramUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Ver el video del cumpleaños en Instagram (abre en otra pestaña)"
-              className="group relative flex aspect-[9/16] w-full flex-col items-center justify-center gap-4 rounded-[1.75rem] border border-cb-purple bg-gradient-to-br from-cb-navy via-cb-navy to-cb-dark px-4 text-center text-cb-white shadow-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cb-purple dark:focus-visible:outline-cb-yellow"
-            >
-              <span className="grid h-14 w-14 place-items-center rounded-full bg-cb-yellow text-cb-dark transition-transform group-hover:scale-110 motion-reduce:transition-none">
-                <Play aria-hidden="true" className="ml-0.5 h-6 w-6 fill-current" />
-              </span>
-              <span className="inline-flex items-center gap-1.5 text-sm font-semibold">
-                Ver en Instagram <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
-              </span>
-            </a>
-          </div>
         </div>
       </section>
 
