@@ -18,7 +18,9 @@ export const metadata = createPageMetadata({
 
 export const revalidate = 300;
 
-const birthdayInstagramUrl = "https://www.instagram.com/p/Df8Kv2dOQiqYuYS_hzrCHhY_MVu4LoPJY0Z8cM0/";
+const birthdayInstagramUrl = "https://www.instagram.com/reel/Df8Kv2dOQiqYuYS_hzrCHhY_MVu4LoPJY0Z8cM0/?lqvp=Z2phYW9hbWR5MTd6";
+const birthdayInstagramEmbedUrl = new URL(birthdayInstagramUrl);
+birthdayInstagramEmbedUrl.pathname += "embed/";
 
 export default async function PortafolioPage() {
   const portfolioHeroBg = buildImageUrl("", "hero-portafolio2.jpg");
@@ -252,7 +254,7 @@ export default async function PortafolioPage() {
             <div aria-hidden="true" className="absolute inset-0 left-2 top-2 rounded-[1.75rem] bg-cb-yellow" />
             <iframe
               className="relative block aspect-[9/19] w-full rounded-[1.75rem] border-4 border-cb-navy bg-white shadow-xl"
-              src={`${birthdayInstagramUrl}embed/`}
+              src={birthdayInstagramEmbedUrl.href}
               title="Video en Instagram del cumpleaños de dos años cubierto por CreatiBros"
               loading="lazy"
               allow="encrypted-media; picture-in-picture"
