@@ -18,6 +18,8 @@ export const metadata = createPageMetadata({
 
 export const revalidate = 300;
 
+const birthdayInstagramUrl = "https://www.instagram.com/p/Df8Kv2dOQiqYuYS_hzrCHhY_MVu4LoPJY0Z8cM0/";
+
 export default async function PortafolioPage() {
   const portfolioHeroBg = buildImageUrl("", "hero-portafolio2.jpg");
   const safeFallbackCover = portfolioHeroBg;
@@ -236,24 +238,24 @@ export default async function PortafolioPage() {
                 Ver galería de cumpleaños <ArrowRight aria-hidden="true" className="h-4 w-4" />
               </Link>
               <a
-                href="https://www.youtube.com/shorts/BQ0QgSEyOAk"
+                href={birthdayInstagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 py-2 text-sm font-semibold text-cb-navy underline-offset-4 hover:underline dark:text-cb-yellow"
               >
-                Abrir en YouTube <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+                Abrir en Instagram <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
               </a>
             </div>
           </div>
 
-          <div className="relative mx-auto w-full max-w-[17rem] pr-2 pb-2 md:col-start-1 md:row-start-1">
+          <div className="relative mx-auto w-full max-w-[22rem] pr-2 pb-2 md:col-start-1 md:row-start-1">
             <div aria-hidden="true" className="absolute inset-0 left-2 top-2 rounded-[1.75rem] bg-cb-yellow" />
             <iframe
-              className="relative block aspect-[9/16] w-full rounded-[1.75rem] border-4 border-cb-navy bg-cb-dark shadow-xl"
-              src="https://www.youtube-nocookie.com/embed/BQ0QgSEyOAk?rel=0"
-              title="Cubrimiento de un cumpleaños de dos años por CreatiBros"
+              className="relative block aspect-[9/19] w-full rounded-[1.75rem] border-4 border-cb-navy bg-white shadow-xl"
+              src={`${birthdayInstagramUrl}embed/`}
+              title="Video en Instagram del cumpleaños de dos años cubierto por CreatiBros"
               loading="lazy"
-              allow="encrypted-media; picture-in-picture; web-share"
+              allow="encrypted-media; picture-in-picture"
               referrerPolicy="strict-origin-when-cross-origin"
               allowFullScreen
             />
