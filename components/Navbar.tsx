@@ -14,6 +14,7 @@ const navLinks = [
   { name: "Audiovisual", href: "/audiovisual" },
   { name: "Quiénes Somos", href: "/nosotros" },
   { name: "Clientes", href: "/clientes" },
+  { name: "Reseñas", href: "/resenas" },
 ];
 
 export function Navbar() {
@@ -89,7 +90,7 @@ export function Navbar() {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center justify-center gap-5 xl:gap-8">
+          <nav className="hidden lg:flex items-center justify-center gap-3 xl:gap-7">
             {navLinks.map((link) => {
               // Determina si esta es la ruta activa. Maneja tanto matching exacto como subrutas (ej: /portafolio/bodas)
               const isActive = link.href === "/" 

@@ -3,7 +3,7 @@ import { portfolioCategories } from "@/lib/portfolio-data";
 import { siteConfig } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticRoutes = ["", "/portafolio", "/audiovisual", "/nosotros", "/clientes"];
+  const staticRoutes = ["", "/portafolio", "/audiovisual", "/nosotros", "/clientes", "/resenas"];
   const portfolioRoutes = portfolioCategories.map(
     (category) => `/portafolio/${category.slug}`,
   );
