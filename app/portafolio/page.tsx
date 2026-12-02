@@ -1,7 +1,7 @@
 import { Contact } from "@/components/Contact";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Play } from "lucide-react";
 import { portfolioCategories } from "@/lib/portfolio-data";
 import { buildImageUrl } from "@/lib/cloudinary";
 import { getCoverImageFromFolder } from "@/lib/cloudinary-actions";
@@ -19,8 +19,6 @@ export const metadata = createPageMetadata({
 export const revalidate = 300;
 
 const birthdayInstagramUrl = "https://www.instagram.com/reel/Df8Kv2dOQiqYuYS_hzrCHhY_MVu4LoPJY0Z8cM0/?lqvp=Z2phYW9hbWR5MTd6";
-const birthdayInstagramEmbedUrl = new URL(birthdayInstagramUrl);
-birthdayInstagramEmbedUrl.pathname += "embed/";
 
 export default async function PortafolioPage() {
   const portfolioHeroBg = buildImageUrl("", "hero-portafolio2.jpg");
@@ -239,28 +237,25 @@ export default async function PortafolioPage() {
               >
                 Ver galería de cumpleaños <ArrowRight aria-hidden="true" className="h-4 w-4" />
               </Link>
-              <a
-                href={birthdayInstagramUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 py-2 text-sm font-semibold text-cb-navy underline-offset-4 hover:underline dark:text-cb-yellow"
-              >
-                Abrir en Instagram <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
-              </a>
             </div>
           </div>
 
-          <div className="relative mx-auto w-full max-w-[22rem] pr-2 pb-2 md:col-start-1 md:row-start-1">
+          <div className="relative mx-auto w-full max-w-64 pr-2 pb-2 md:col-start-1 md:row-start-1">
             <div aria-hidden="true" className="absolute inset-0 left-2 top-2 rounded-[1.75rem] bg-cb-yellow" />
-            <iframe
-              className="relative block aspect-[9/19] w-full rounded-[1.75rem] border-4 border-cb-navy bg-white shadow-xl"
-              src={birthdayInstagramEmbedUrl.href}
-              title="Video en Instagram del cumpleaños de dos años cubierto por CreatiBros"
-              loading="lazy"
-              allow="encrypted-media; picture-in-picture"
-              referrerPolicy="strict-origin-when-cross-origin"
-              allowFullScreen
-            />
+            <a
+              href={birthdayInstagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Ver el video del cumpleaños en Instagram (abre en otra pestaña)"
+              className="group relative flex aspect-[9/16] w-full flex-col items-center justify-center gap-4 rounded-[1.75rem] border border-cb-purple bg-gradient-to-br from-cb-navy via-cb-navy to-cb-dark px-4 text-center text-cb-white shadow-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cb-purple dark:focus-visible:outline-cb-yellow"
+            >
+              <span className="grid h-14 w-14 place-items-center rounded-full bg-cb-yellow text-cb-dark transition-transform group-hover:scale-110 motion-reduce:transition-none">
+                <Play aria-hidden="true" className="ml-0.5 h-6 w-6 fill-current" />
+              </span>
+              <span className="inline-flex items-center gap-1.5 text-sm font-semibold">
+                Ver en Instagram <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+              </span>
+            </a>
           </div>
         </div>
       </section>
