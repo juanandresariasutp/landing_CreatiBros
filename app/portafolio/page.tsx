@@ -1,6 +1,7 @@
 import { Contact } from "@/components/Contact";
 import Link from "next/link";
 import Image from "next/image";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { portfolioCategories } from "@/lib/portfolio-data";
 import { buildImageUrl } from "@/lib/cloudinary";
 import { getCoverImageFromFolder } from "@/lib/cloudinary-actions";
@@ -209,6 +210,54 @@ export default async function PortafolioPage() {
               </div>
             </div>
           </ScrollAnimator>
+        </div>
+      </section>
+
+      <section
+        aria-labelledby="video-cumpleanos-titulo"
+        className="bg-cb-white px-4 pb-12 dark:bg-cb-dark sm:px-6 lg:px-8 lg:pb-16"
+      >
+        <div className="mx-auto grid max-w-6xl items-center gap-8 rounded-3xl border border-cb-purple/15 bg-gradient-to-br from-cb-cream via-cb-white to-cb-purple/10 px-5 py-8 dark:border-cb-purple/30 dark:from-cb-navy/40 dark:via-cb-dark dark:to-cb-purple/15 sm:px-10 md:grid-cols-[0.85fr_1.15fr] lg:gap-12 lg:p-12">
+          <div className="md:col-start-2 md:row-start-1">
+            <h2
+              id="video-cumpleanos-titulo"
+              className="font-arsenica text-3xl font-bold leading-tight text-cb-dark dark:text-cb-white sm:text-4xl"
+            >
+              Dos años que merecen <span className="text-cb-purple dark:text-cb-yellow">volver a verse</span>
+            </h2>
+            <p className="mt-4 max-w-lg text-base leading-relaxed text-cb-dark/75 dark:text-cb-white/80">
+              Acompañamos a una familia a celebrar el segundo cumpleaños de su hijo. Este video vertical guarda un pedacito de ese día para revivirlo y compartirlo en familia.
+            </p>
+            <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
+              <Link
+                href="/portafolio/cumpleanos"
+                className="inline-flex items-center gap-2 rounded-full bg-cb-yellow px-4 py-3 text-sm font-semibold text-cb-dark transition-colors hover:bg-cb-navy hover:text-cb-white"
+              >
+                Ver galería de cumpleaños <ArrowRight aria-hidden="true" className="h-4 w-4" />
+              </Link>
+              <a
+                href="https://www.youtube.com/shorts/BQ0QgSEyOAk"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 py-2 text-sm font-semibold text-cb-navy underline-offset-4 hover:underline dark:text-cb-yellow"
+              >
+                Abrir en YouTube <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+              </a>
+            </div>
+          </div>
+
+          <div className="relative mx-auto w-full max-w-[17rem] pr-2 pb-2 md:col-start-1 md:row-start-1">
+            <div aria-hidden="true" className="absolute inset-0 left-2 top-2 rounded-[1.75rem] bg-cb-yellow" />
+            <iframe
+              className="relative block aspect-[9/16] w-full rounded-[1.75rem] border-4 border-cb-navy bg-cb-dark shadow-xl"
+              src="https://www.youtube-nocookie.com/embed/BQ0QgSEyOAk?rel=0"
+              title="Cubrimiento de un cumpleaños de dos años por CreatiBros"
+              loading="lazy"
+              allow="encrypted-media; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
         </div>
       </section>
 
