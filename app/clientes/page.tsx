@@ -24,6 +24,7 @@ type Client = {
   image?: string;
   instagram?: string;
   photoId?: string;
+  logoOnWhite?: boolean;
 };
 
 const clientCards: Client[] = [
@@ -66,6 +67,7 @@ const clientCards: Client[] = [
     description: "PreICFES intensivo y grupos de estudio para estudiantes que se preparan para la prueba Saber 11.",
     instagram: "preicfes_ascensus",
     photoId: "ascensus",
+    logoOnWhite: true,
   },
   {
     name: "Carrera Río Caña",
@@ -200,7 +202,7 @@ export default async function ClientesPage() {
             >
             <div className="group flex flex-col rounded-2xl overflow-hidden bg-white dark:bg-cb-navy/30 border border-cb-dark/5 dark:border-white/10 hover:border-cb-purple/50 dark:hover:border-cb-purple/50 shadow-md hover:shadow-xl transition-all duration-300">
               {/* Imagen */}
-              <div className="relative aspect-video overflow-hidden bg-cb-dark">
+              <div className={`relative aspect-video overflow-hidden ${client.logoOnWhite ? "bg-white" : "bg-cb-dark"}`}>
                 {client.image ? (
                   <>
                     <Image
@@ -208,12 +210,14 @@ export default async function ClientesPage() {
                       alt={client.name}
                       fill
                       sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                      className="object-cover transition-transform duration-500 group-hover:scale-110"
+                      className={client.logoOnWhite ? "object-contain p-5" : "object-cover transition-transform duration-500 group-hover:scale-110"}
                     />
-                    <div className="absolute inset-0 bg-cb-dark/20 group-hover:bg-cb-dark/10 transition-colors duration-300"></div>
+                    {!client.logoOnWhite && (
+                      <div className="absolute inset-0 bg-cb-dark/20 group-hover:bg-cb-dark/10 transition-colors duration-300" />
+                    )}
                   </>
                 ) : (
-                  <div aria-hidden="true" className="grid h-full place-items-center bg-cb-navy p-5 text-center text-xl font-bold text-cb-yellow">
+                  <div aria-hidden="true" className={`grid h-full place-items-center p-5 text-center text-xl font-bold ${client.logoOnWhite ? "text-cb-navy" : "bg-cb-navy text-cb-yellow"}`}>
                     {client.name}
                   </div>
                 )}
